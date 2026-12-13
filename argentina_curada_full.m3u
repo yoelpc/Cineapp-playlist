@@ -9,11 +9,9 @@ http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Telefé.(Argentina).ar" tvg-name="Telefe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="AIRE - ARGENTINA",Telefe (4)
 http://45.130.161.15:8000/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Telefé.(Argentina).ar" tvg-name="Telefe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="AIRE - ARGENTINA",Telefe (5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.mitelefe.com/
-https://telefe.argtelemax.workers.dev/
-#EXTINF:-1 tvg-id="Canal.Telefé.(Argentina).ar" tvg-name="Telefe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="AIRE - ARGENTINA",Telefe (6)
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
+#EXTINF:-1 tvg-id="Canal.Telefé.(Argentina).ar" tvg-name="Telefe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="AIRE - ARGENTINA",Telefe (6)
+http://200.115.120.1:8000/play/ca016/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="AIRE - ARGENTINA",Telefe Internacional
 http://190.60.60.114:8000/play/a00r/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-name="Telefe Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="AIRE - ARGENTINA",Telefe Internacional (2)
@@ -38,6 +36,8 @@ https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 http://200.7.99.59:8000/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar@SD" tvg-name="El Trece Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/El_Trece_Logo_2020.svg/240px-El_Trece_Logo_2020.svg.png" group-title="AIRE - ARGENTINA",El Trece Internacional (3)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Nueve" tvg-logo="" group-title="AIRE - ARGENTINA",El Nueve
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213325/ei/Lfgea-vuF8rU1sQPpvKy6Q4/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/yGLVhAklLyM.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb-pmUJrRK4s1DwLV8D28ERl2gYkKcj8NmIJT977XbD6LIdT8t76jKGzPqAzghsksK5Sufo3Q3I9/spc/nfZ8ZgYivqSXma_erUnLUqZxS0g6hnhzShqO57tie9vqRDDWP6wNOPYnq1sI/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1958000/met/1797191725,/mh/_r/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgZF-y2Nv0hUcqXK-VXE2t22PMWnJtH4NK7dzCgOgrRBICIQC8FaTn4NcYzpt9M57pL-B7Vc3p9afb16o2O4QzByPErA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAMVLbgQbNP5fElnUs1BSBg75oXsk4lo8rTFXIlz4lCBHAiAxsHQKAlUKlZmb0BdDBJbfXYPpEroAOSKJkIxFeZ6_Eg%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="Canal.America.TV.(Argentina).ar" tvg-name="América TV" tvg-logo="" group-title="AIRE - ARGENTINA",América TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
@@ -53,6 +53,9 @@ http://181.224.200.5:2277/play/a0dc/index.m3u8
 #EXTINF:-1 tvg-id="Canal.America.TV.(Argentina).ar" tvg-name="América TV" tvg-logo="" group-title="AIRE - ARGENTINA",América TV (5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://tv.mitvparaguay.com/hls?id=americatv
+#EXTINF:-1 tvg-id="Canal.America.TV.(Argentina).ar" tvg-name="América TV" tvg-logo="" group-title="AIRE - ARGENTINA",América TV (6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213330/ei/Mvgea-39AbuYobIPqZvl4QU/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/D5Zx3laYDgU.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb-NMmaOQDtCuWTapwoD3DpJCotEYxg2rU4Exu3KuJP-o2okL8jHXAMPDpVq4kUSPulHkBrQMrBg/spc/nfZ8ZtSeTS7W__OPYFfbfVWcFvp8RCwANqDXgK5ccCgE73JurF-66dgjAV_i/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1932500/met/1797191730,/mh/az/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227521,52409619/mt/1797191332/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgYGE5NrlLdWoMolkZ8-nBTQZTgt9jeLP6NQ8MXNZ2jmACIEKdF4JUWZHyhUiWWi6Y0P99LI7aOPzQXGMAijVmfifG/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAJ4gXILN0fUgJxBTsqYCsFySMuOwOYMRTht4WLuMUAmcAiASYpJJo8Ul2-jpTIOi2e0yBDOzK-jYWbmc3PtKYNVedQ%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Televisión.Pública.(Argentina).ar" tvg-name="TV Pública" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/TV_P%C3%BAblica_Digital_logo.png/240px-TV_P%C3%BAblica_Digital_logo.png" group-title="AIRE - ARGENTINA",TV Pública
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_480p.m3u8
@@ -66,8 +69,6 @@ https://g1.proy-slo.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-2000
 #EXTINF:-1 tvg-id="Canal.Televisión.Pública.(Argentina).ar" tvg-name="TV Pública" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/TV_P%C3%BAblica_Digital_logo.png/240px-TV_P%C3%BAblica_Digital_logo.png" group-title="AIRE - ARGENTINA",TV Pública (4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 https://g4.proy-hor.transport.edge-access.net:443/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_480p.m3u8
-#EXTINF:-1 tvg-id="Canal.Televisión.Pública.(Argentina).ar" tvg-name="TV Pública" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/TV_P%C3%BAblica_Digital_logo.png/240px-TV_P%C3%BAblica_Digital_logo.png" group-title="AIRE - ARGENTINA",TV Pública (5)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198782/ei/Xb8ea5GEPOKOobIPtc-P2AI/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/AeKp5wFkjNc.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZIlyCipfiWSVhIFZrrfGtk98AGTW_hW3pLc3-T5d8LDTFNZQcQCY1ikw86js_M65hRCDothymo8uPCk/spc/nfZ8ZlGaGza79M_f3HwYTboAoLft-fHXviWkTup1bQ8pRJIUiHop_W4UR4Rs/vprv/1/reg/0/playlist_type/LIVE/initcwndbps/1807750/met/1797177182,/mh/HS/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAOz5K-44l3ZsHDfs60-2930vmtBeyqfgVCc-Xf5N8H5lAiAMPwJsRpyOiK1WUTQaHqh35zfd7_vlRrLGGYAzylqgUw%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgWJqt_UABabacT3LT9b8JCvwNp3I_Drx8QiA6HZ_TOEYCIQCNDBjKdwiFAiB4weFb4xw4LEoR3uNWt4M8TL1S3tptVQ%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="Net TV" tvg-logo="" group-title="AIRE - ARGENTINA",Net TV
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Net TV" tvg-logo="" group-title="AIRE - ARGENTINA",Net TV (2)
@@ -80,9 +81,7 @@ https://joy.nx-pc.edge-apps.net/hls/lb0ol-ailc9-5k80-j4fj6.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="Net TV" tvg-logo="" group-title="AIRE - ARGENTINA",Net TV (5)
 http://45.226.205.96:48000/play/a09p/index.m3u8
 #EXTINF:-1 tvg-id="Canal.El.Doce.(Córdoba).ar" tvg-name="El Doce" tvg-logo="" group-title="AIRE - ARGENTINA",El Doce
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198879/ei/v78ea5m6MsGU-LAPvo2RwAc/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCiWHHZx-LFYrbp1rH9c9-LGcByKC8t7TRRwO7ecFDr6XgP_urvrIu6UIgfpdm6PKG5vbM20GYS9/spc/nfZ8Zjy82fQm3OlkYeA3-N2Vx8XbrLJRSXCNfafB-IwOatG5l_lGGshh6aK0/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177280,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgVZP7Y9jFzACajgpw4COwlgZAiBApPfJTeOf-vuhIbsUCIQC6yS1SdPwqsGCRO4cPavTnY_JXznpriNDLrWFGYanLuA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhANqRH4zHkag9cYBABpOC8LTuiSEAN2yCBt_uSUteJwEMAiAmRMwxw7E8L_aZ-qChVSSry2ccOttdtPcoGNsy3UEKpg%3D%3D/playlist/index.m3u8
-#EXTINF:-1 tvg-id="Canal.El.Doce.(Córdoba).ar" tvg-name="El Doce" tvg-logo="" group-title="AIRE - ARGENTINA",El Doce (2)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797206376/ei/CN0ea4zIE6qgobIP5NSa6Q0/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb9wGk5MiIXxG_YKbc0eirPM7AC7Bl64KGLmrNZjdwzGD3pOGV_Wl32V2k14EG10IDE5XwKsZAOo/spc/nfZ8Zi8GQWPF8aDk8CVi7UaHo-0Fozwct4h0D9Nn5A8jmbgPm0UKjQvzKvCO/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1792750/met/1797184776,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521,52409619/mt/1797184376/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAMfiUQGvAFEPiASNQhcJWNfpIxezub8-GyVuLfKGFx5hAiA5JvA_8v859Dq7KNaIp9ueAXIXrlHzvwH__bFFHbJSaA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAPsYjO6zo953-LrAF40vF_-ThdKEw2hYpP4TwEjuVl4fAiEA6jljtdLB4elIxb30kVXtfurEw5PV2i8-3WDCF8Bg5v4%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213324/ei/LPgea9yGE5qJ1sQPi9S12QQ/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb-Fz_ThL0sBJWUpDS9BSCBhFdjk2D0CJd7owV6YeGjLWOkDkHGqugb1HO_11KmwhzEIxezxI-OP/spc/nfZ8ZmJHKQkkHW2I1jZHXxJoU-e1j1Xt15jl4NXLmK4HY9-B369w4_sXMwga/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1932500/met/1797191724,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797191332/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgZaV1t_2dmidi_kjLKzyyx-r-Euax5DYU6igG67AOxFYCIFhN_JHmU4Dc26an0HXnsJe0Eyv9qfCo3kd-D75eIhz4/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAInb_1DNRkyH6r1bW4s9xSXU2xXZhaBaHqIsKXmt_Ff9AiBq1vXWm5Ig_Mq7n8J7Tw3DZfxZIfmzlr3LkSOJBVMPZw%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="Telefe Tucumán" tvg-logo="" group-title="AIRE - ARGENTINA",Telefe Tucumán
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
@@ -280,7 +279,7 @@ https://joy.nx-pc.edge-apps.net/hls/719b8-4446k-bgh4e-5pp8f.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/TN_logo.svg/240px-TN_logo.svg.png" group-title="NOTICIAS - ARGENTINA",TN (5)
 http://45.188.229.33:8000/play/a1a3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/TN_logo.svg/240px-TN_logo.svg.png" group-title="NOTICIAS - ARGENTINA",TN (6)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198722/ei/Ir8ea5CbBsP7-LAPnqqxkA4/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/cb12KmMMDJA.4/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgGnVb6Fnk8-bOH6pgXRTeVDM4bFGQzgCIVVsWTwypgqE9kXJifAsTQzbWL03J6Huj4mk0LlpoQ/spc/nfZ8Zp8O3S5Sysk6jLTPgDgkAcTrLCIQuHxKC7Q8ufSdUdwpM8wydUl0jEdy/vprv/1/reg/0/playlist_type/DVR/hcs/sd/initcwndbps/1807750/met/1797177122,/mh/o5/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhALepw9q3nGJyst8-kKX7LkyQ8MlzJ1ToSI9DEGpsRrGAAiB3m3_wQ4AaIfqUXo1Y-cqGN8Tu9RbWAvWAKJqrqW3aBA%3D%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAN9nH2Kaw_ChriGv45Px6UCCOA3kRt6WKF6cXOilzkItAiEAxUWTiMPUePs1xmgwPqt_cBSvQf4OORbM3eOIVFcmOTs%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213178/ei/mvcea-HfGPihobIP4MjKqQ4/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/cb12KmMMDJA.4/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb90MZo3hy3MOj5TPS2eLqOtZueUzle1i0mhy8gw9AbACdZTAduO0Fevekg12ff1hnteUqBV6EwL/spc/nfZ8ZukYq8EBs65uAR1GHGJFP2o6Rl-YOLnvbjx1lzc4p4IswbMvkLnYKO_Q/vprv/1/reg/0/playlist_type/DVR/hcs/sd/initcwndbps/1958000/met/1797191578,/mh/o5/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rmhost/rr2---sn-ja5gv5g-5x2l.googlevideo.com/rms/lva,lva/smhost/rr1---sn-ja5gv5g-5x2e.googlevideo.com/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgRmsbA55XrcBNHEsaN6WvfgISvSCYYMzuKwNQYnBAJKACIQCp5TEHRGnYCrCU4DcLNRwgrIwUcVzUtSNJII7jBhIRyw%3D%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms,smhost/lsig/APaTxxMwRAIgY9L-onEctly4kMGUjBbcWcyl-MD5ZCdfFns_PP4EyywCIFymzd3YzcLG1pir1C2-4lMNQbmXPf80JCYwFtTPrecA/playlist/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Crónica.HD.ar" tvg-name="Crónica" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Crónica
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://g1.vxral-hor.transport.edge-access.net/a14/ngrp:cronicatv_video1-100044_all/playlist.m3u8?sense=true
@@ -290,20 +289,16 @@ https://joy.nx-pc.edge-apps.net/hls/50l1p-9en4e-g05p7-n6588.m3u8
 #EXTINF:-1 tvg-id="Canal.Crónica.HD.ar" tvg-name="Crónica" tvg-logo="https://i.imgur.com/k2Ku8Ib.png" group-title="NOTICIAS - ARGENTINA",Crónica (3)
 https://list.iptvcat.com/my_list/s/5b9364767c66299c137193ddf46ba05c.m3u8
 #EXTINF:-1 tvg-id="Canal.Crónica.HD.ar" tvg-name="Crónica" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Crónica (4)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198776/ei/WL8ea8PcMvmlobIPoMuV-Ao/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/hw4uHyct4vg.8/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyChK8GTX9Tll1u_xyPcGmTN_GZyY4Xsi9tsL5ZfR5WdSFL17EN4DRVxLSsHqwCwcEgsNn7eLEi4N/spc/nfZ8Zsg-bd1RdTd_NPm8ia_OFc6DJK9EjQyX0px9RtLhV7HY_Las1E8Kze9M/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177177,/mh/B7/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAJ4GGWUaTXX3JPdbP2-EBn24Zqc4qb2Th7brL2-eC9PKAiEAoNlY1X-QmqN0P3k1Q4VxiWKqiAABT3Dpwf6DsbXrqGQ%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgMaD-UcPnePmV729grJKloqU7R4ft_Ast6MXWiUQ8scECIHMOvvkzoJUC7O2JCfdkZBVuVAZt5a77Oazuh-hjA2hV/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213227/ei/y_cea4XvAeX31sQPobL42Ao/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/hw4uHyct4vg.8/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb9A7_1ZdH8IlChaV-nlGCXy3YBLgwvNsM6LL7cxfhlf8g4nXTEk-_vK3AJR1zRpt8XEfxIHeIio/spc/nfZ8ZqlcdXQ-hgf9fPLiLglOc4UjV8q3uSDqA6PzV5jCgrnlfvGdpsipmFbr/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1958000/met/1797191627,/mh/B7/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAKQkE9E-Bbcp5g5aGy6NFmZOc8FybhoIXfR4HK-Ng7SwAiEA7PMn3IP7qddDcY2utgRl2keeyfkUjQDF6UrrxIcPAis%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAP0V2SyLntPc1QoLe_X3AqdCLdyW3CWKaItHdzk6AiYcAiEAn3Rs0zBXNa5aj78I-snk-9WRrqIOCfEc3ASHm9Xa_ro%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Crónica.HD.ar" tvg-name="Crónica" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Crónica (5)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198770/ei/Ur8ea43dO6-b1sQPmu2NyQo/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/hw4uHyct4vg.8/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCjKJfHqay9Rt7cuBND2CKsBIsSxQhoYxKe-t_qJ__-FOiLLn4L35kLtc7JqfbpEoo8kVNICxHJL/spc/nfZ8ZqcU6qvQ48hUOR4Ymkf7NGrlYOj_8dTkwYty1y-t0mu_Yalm5cOgvmiX/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177171,/mh/B7/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227521,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgCQAxPU723HW8dzR3YDFkC7eRIt3HlCEnxhv10vhGmdUCIFP4wIjEqphzrgLxq4_fIQZ_bQiGD4lDEYeZsalanqiL/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgcAtJbdCfOc3l2nF07tALv241dKcmfQSnKuEFR-f5Oo8CIQCm-GiERHXXTd4S39xLa6t62FZtHWrYJdnswTOg0DgI4g%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213227/ei/y_cea_umCNiiobIP0KDOsA0/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/hw4uHyct4vg.8/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCglx1fmXYegF9uIv4tEpcvPrQWarSmMRb8xicmeC4D9_61NVfFBfVRbc6WoMYY3pcZXK5rIdc9s/spc/nfZ8Zn-go_2CZOJG6dX_3NIFXMtjYTJ_vEz8PQzx4W_st_nGYrsPzAXw6Rb-/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1958000/met/1797191627,/mh/B7/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgS6ccrZPnTo998AOPqM9YVHAfNmYZtT8aaqLAF9GJf2ECIQCFbcr7FJ-PMpG2V5NUj4RoweBYoJJ4Dqlw8kv-atuflQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgTwghbNeMyEDHnFsWX2MXP5UWkYdOkksfdBb6uOzkGyYCIQCcjzLKvoN7WpU5iRTNPInc4Ugo4zLD6i8zL82pLCRcEQ%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/C5N_logo_2021.png/240px-C5N_logo_2021.png" group-title="NOTICIAS - ARGENTINA",C5N
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/C5N_logo_2021.png/240px-C5N_logo_2021.png" group-title="NOTICIAS - ARGENTINA",C5N (2)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198716/ei/HL8ea9GmCurp1sQPmZe8sAQ/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/rZtTUCxpPuI.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb-I0mwv1IhfDAXk3a2SSbaT1iNjil-wS71sBlWByp1wL4bCOZ9vIgyz1uoHvzxQCPo-CtL0fjqF/spc/nfZ8ZsJirCKD-oROEXb7_A-fMHvTKpJi3RRPF3giWCsJsVGKGJYFRMxCGcuV/vprv/1/reg/0/playlist_type/LIVE/hcs/sd/initcwndbps/1807750/met/1797177116,/mh/5N/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/2/pl/55/rmhost/rr3---sn-ja5gv5g-5x2e.googlevideo.com/rms/lva,lva/smhost/rr1---sn-ja5gv5g-5x2l.googlevideo.com/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227522,52406350,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgPG-H8oraf_EEuKZVQ4QnJprdWF-8fx2UiFzmMm1hlQYCIQDxINKSIn0g5PzOdWFU9LnR7yDnfFkdEAXOg2yXBiDGhg%3D%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms,smhost/lsig/APaTxxMwRgIhALxTOZj-RZQVReMBc3n0efPQ4iEbqeN18vCuM8G83_mzAiEA3ghVdO9EYjIaV9TOjmwUNnwhC5fJ5FiVOrSDFga1iSc%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213177/ei/mfcea_WDOsva1sQP4bbagQU/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/rZtTUCxpPuI.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZIlyCjtyOsgFw5rTberCPLXoynYh2eco_VOAYMXgVYOw57VrQBngPt2IeWlntwRAST34LQZdGvyV7Pb/spc/nfZ8ZpGTfqqJl3NdXIV8rbzl8xzeGH9D8cbFMbXzEedxltJFKPLBOGb9jd9v/vprv/1/reg/0/playlist_type/LIVE/hcs/sd/initcwndbps/1958000/met/1797191578,/mh/5N/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rmhost/rr1---sn-ja5gv5g-5x2l.googlevideo.com/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAKgE6I8rGY9KvY6_pqMgcIiQSbJlaWj6IaFPUzAinSt3AiEAuODYtjfdT9vpTgCpdub48j66eWHtoEAMWYiTzWm6c2g%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms/lsig/APaTxxMwRgIhANlIJi0hDNwmDtoCNxjxGjgnXg3ABCc3bXEXSeW61S7BAiEAmQ8JNhX_3wWCQgt96UYZqrxDqH3orSNCQCpYi8xtogE%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/C5N_logo_2021.png/240px-C5N_logo_2021.png" group-title="NOTICIAS - ARGENTINA",C5N (3)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797206257/ei/kdwea5yZJ4WZ-LAPxu3SkQ4/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/rZtTUCxpPuI.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb-Hp_SauKSfjWMI0eOr4GtyzajeMfbDhNwb-A-s0QU4IWC9UdaRIVyGvL1vbA8Ml6ZdU1A7VQFz/spc/nfZ8ZoajQ4z__WBThv9lyEg8sM-Y4jy98LP9NP1h-uec3ZworyFKYHFHK_GT/vprv/1/reg/0/playlist_type/LIVE/hcs/sd/initcwndbps/1826625/met/1797184657,/mh/5N/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/1/pl/55/rmhost/rr3---sn-ja5gv5g-5x2e.googlevideo.com/rms/lva,lva/smhost/rr1---sn-ja5gv5g-5x2l.googlevideo.com/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52338434,52409619/mt/1797184134/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgX_DwDXwnYBBxQIVX1W_GU4DOb63pNinuf3u9vcWg-oYCIQChvzlUGF_WXmNo-buSRM_laKnOu3P2esu_4lbxizRoqg%3D%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms,smhost/lsig/APaTxxMwRQIgbhxsqmiPHuxAETptjaT4cM0i7uH5W6tltVi7mjmHlVYCIQDXOyLertzbK5EO4Gook5e24QyQyY7WobFOBd2WeHVLOw%3D%3D/playlist/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/C5N_logo_2021.png/240px-C5N_logo_2021.png" group-title="NOTICIAS - ARGENTINA",C5N (4)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198722/ei/Ib8ea6itPPLo-LAP8fO-yQU/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/rZtTUCxpPuI.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZIlyCgR1PRhlJQc6eeTfmbK2pvg1A6nft6LAM99MlDbK-wM5k9BRvGlFBwJxKn4pvaqPdFWvGJ6DS4e/spc/nfZ8ZlB6Hu8GVAaX9p6GOF_81Db7tNT8y9OPjnfpxQJHACXTPlv0exQS9oCF/vprv/1/reg/0/playlist_type/LIVE/hcs/sd/initcwndbps/1807750/met/1797177122,/mh/5N/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgYA-D3cXVfGniKPpChTkNJDulbiz66Yzu-uY4Hv_N0DACIQCeT8pmPofRp1iYDxeHvedYgNftE8a4efBx699Ehq9YUQ%3D%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAIpvke1LAiaE4o2FlXJS7DokxxSsHxQcgJ6GPM7C3QRpAiBTIXvNO8h_Wr8chaVzOt4woWwvjsom4Gr7P9xVyi7gsQ%3D%3D/playlist/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/C5N_logo_2021.png/240px-C5N_logo_2021.png" group-title="NOTICIAS - ARGENTINA",C5N (5)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797206257/ei/kdwea4KEHsfJ1sQPqd3ngAc/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/rZtTUCxpPuI.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb__uwrUo-w2NkeoV1SNa-ZxjIslslmnAhqzV7KTX4E7WCwe8ar_Uzz_Re1FoVU6mDWOp9srB20c/spc/nfZ8Zr9Ea0Pid8QXyQzgVBnYSyJRWmrZsmxzAezLLDpdFsUtNexmABQoqMze/vprv/1/reg/0/playlist_type/LIVE/hcs/sd/initcwndbps/1826625/met/1797184657,/mh/5N/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/2/pl/55/rmhost/rr3---sn-ja5gv5g-5x2e.googlevideo.com/rms/lva,lva/smhost/rr1---sn-ja5gv5g-5x2l.googlevideo.com/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52338435,52409619/mt/1797184134/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgBzSO3ZSu0gNmvB2x6MPoVisCzBFnk8vghecb5lXYnDYCIAvi1W7b_qg0P1rUd9f7UWZ2FBQjLNMWqhR1DCypol7C/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms,smhost/lsig/APaTxxMwRQIgPm7X22FadnytEAsdSQ0blW9ZttBvbul3eS7KzBk3FjsCIQCqQCrXFCExY6yGrCD-Um16NfqmXE6GdM3uBkIiLMHArA%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213177/ei/mfcea4fUCqa81sQPwtivEQ/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/rZtTUCxpPuI.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb_9arryylG5fddxO66QiqSI8zOubMlMoFer5FWfy2gUMUmHoAcXq8gJ7TemZLDpReKbgPr0s9di/spc/nfZ8ZnR0bUjWhsfoYy2qZFfS6s1fEsa0TouPbx-0sKzX5g08CLUsuufdVL2x/vprv/1/reg/0/playlist_type/LIVE/hcs/sd/initcwndbps/1940875/met/1797191577,/mh/5N/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rmhost/rr1---sn-ja5gv5g-5x2l.googlevideo.com/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227522,52409619/mt/1797191327/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgNrWA8QqpoW_527NSQAy1Zn-35zy_ADV_J5WmZGViIx0CIDvTiDDPf0qg1seI42ztLC33KqNhCkODJUsRYb3lSH0W/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms/lsig/APaTxxMwRQIhAPuwQGB1wIzpEZ2siJ_utB_e49eDeT7afPuyd4lfXFabAiA45lh2vU3aOzX9KJTouLnXZjJHeTsTecocd6FXNiTpHQ%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/A24_-_Argentina.png/240px-A24_-_Argentina.png" group-title="NOTICIAS - ARGENTINA",A24
 #EXTVLCOPT:http-user-agent=iPhone
 https://g1.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056.m3u8
@@ -319,9 +314,10 @@ https://g1.mc-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u
 #EXTINF:-1 tvg-id="" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/A24_-_Argentina.png/240px-A24_-_Argentina.png" group-title="NOTICIAS - ARGENTINA",A24 (5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/A24_-_Argentina.png/240px-A24_-_Argentina.png" group-title="NOTICIAS - ARGENTINA",A24 (6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://g1.mc-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
+#EXTINF:-1 tvg-id="A24.ar@SD" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/A24_-_Argentina.png/240px-A24_-_Argentina.png" group-title="NOTICIAS - ARGENTINA",A24 (6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
+https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 26" tvg-logo="https://telechancho.github.io/tvlogos/Canal26.png" group-title="NOTICIAS - ARGENTINA",Canal 26
 http://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 26" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Canal 26 (2)
@@ -330,22 +326,20 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/l4bk3-m0kk9-e914k-dm053.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 26" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Canal 26 (4)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198886/ei/xr8ea8f3NN711sQP7LSHwQo/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/Iqe8f7l27pY.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb9CMkoZe8KCi6MHwpsJ42OmfGwL5VjcCWkLAJ5iOOvP0guI0Olp_RfIpE3aIS_gn6XAyi_fV0ac/spc/nfZ8ZqKzvZOcunzsRg6Vwu3Zb-1hf4yNASFyVeB-bpmP1aKXEmjjlKx9zJke/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177287,/mh/X6/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgNvCENZqy2mOOFA4f91JU8U_1Ka4Xl45xwoe8OYnxrYACIQCZosTJ467tpFPc_Jrny8gXtvOvqsTTTeNDQCOaFlV2VQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgc354Ar9ADRwfIotrB39S7fLTjkW0w2EkfBZdufGwQcQCIQCh56U2ZBPZd64rmbRs8mSWr-jrXVmMY56ccTJMpXS4Kw%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213331/ei/M_gea-PeL87mnOAPuIKX6Qg/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/Iqe8f7l27pY.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb-7Ox2cwJkMso2Mq1Cp2orGu5FQGmycUmOIQvBmm42UX0xziGhDZygHZWC6GKwlRxb-rDRaHoDm/spc/nfZ8ZmysKVA51T6fBmcfSF0fvFybfRK2l4I4KoIegMUEQ5ztR-GIdfy08tuR/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1958000/met/1797191732,/mh/X6/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAKEOTclomXngyAlv_jaduEwMGMKEyzEh6CUUQlYYk1s1AiEA2_BhVw-ooGiC0sCb_ZcqakjKDyJ6BIl7eojUdIYrn10%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAL2IeeIBCCZGHNifxcJB3vvqdiAsVr5VE_DjKB1Bj542AiEA1khH_3Yrma775pvDxquIzM8Q5SoT_AfCPcOxbwI5P18%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="LN+.ar" tvg-name="LN+" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png" group-title="NOTICIAS - ARGENTINA",LN+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LN+" tvg-logo="" group-title="NOTICIAS - ARGENTINA",LN+ (2)
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090574&extension=m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LN+" tvg-logo="" group-title="NOTICIAS - ARGENTINA",LN+ (3)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198780/ei/XL8ea9KlNv7c1sQPsOfKGQ/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/FEWZjXJ7M0c.21/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/bui/AZFAFb_JN0k6BKJDIAPr_ThFdeqTJlJ4nMtyO3905eELEG_Zt1FjtUP9Y83Ta2d5oE3XidA6dTX1QlSd/spc/nfZ8Zpx_y_WaHgSVexf1LYLWFLWEPZgBS9iRMhD9_vYIS80q6KJ_KiQaxpZi/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177181,/mh/Ph/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgfVEB2l5_f12FPeHGV8GMUrRE1xYKPJxT61fbhkPhl74CIBuK4-nqcygP7V1otlZcpNBIyfkUe8HrB9WU2sOkRcMQ/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgbOIeQXhkzERZe8W1DIHXZV13lXMKDRZTuibpKVoNVMwCIDhlCt5JHPyi7fIozEsXxiIkqYcEwpg656QKZF8rNw3L/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213228/ei/zPcea8O5FLubobIP68b_mAs/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/FEWZjXJ7M0c.21/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/bui/AZIlyCiWQ-WJlfASRIIL0AuJKmQcVHm-P0OWvwOAn5eFSk3_9ZdTJ03UsVvMJZrvl-ZsUXt9W1UYOqNf/spc/nfZ8ZvAdQXPFriDpk86gCjPjjM5miA9pFGWdsmBWBno5kVtcKvV_OeyKNRJz/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1958000/met/1797191628,/mh/Ph/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAMrcXPrvBO06yoOzjcH_T7QNIayOEEC1EVJ9OLQaHiEJAiAe2-MpNJ7o7_1eI7Vo7O44DnQIhnnVnhKKoFy4b51L0w%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgH42C8wzpi9ktRQodXRbN8_vnL8gvsSkB5K_gorSYnZ8CIFhMnwoDlZrcW9HfmRefIAPNYLQPypq_HiGaso0mhdJ4/playlist/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LN+" tvg-logo="" group-title="NOTICIAS - ARGENTINA",LN+ (4)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198780/ei/XL8ea_23DfiTg-UP9ZSqgQs/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/FEWZjXJ7M0c.21/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/bui/AZIlyCgLMS5nQJpkZ3ONjhc-a9Zd6u4aL3CuTTL80yvEBVWeFWn27zL3pZluyFpF6VkgAPVJthw4T_pQ/spc/nfZ8ZqqN66ApM6lzQm09I-os9lkzOr98D7T7ynxGxnQsdeMM_j0FaYE5fxGK/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177180,/mh/Ph/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227522,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgFskWweR_pB3gvKisqZYhIEXgzmU8r9-5HjZRIMujk2oCIBD8geRQ1IXxCp1JIqaf3JBUF2kzQpQhmqt6M6zt-Jvt/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAIVAV9ft3gvw0tbpisHaI6h42HLo134yMPck7dJv7iefAiBIboZOTy0K1GvpOQ7TST-4AksuVZMReZpUlxQCA_A_vA%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213228/ei/zPcea5yqAuCj-LAPqIKX-AY/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/FEWZjXJ7M0c.21/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/bui/AZIlyCipW-StrOwb8N_G3HowYiD5-mt8Pebgyck21BNOBmUVcbXzLmTVZgFxp2lIJ3wJK6RUjS0j-z55/spc/nfZ8Zkd-TKIvTS2Xlolz3PO4rwQvmMiRDO5e0RsHUNa8MQeLjQZDowp81Pcn/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1940875/met/1797191628,/mh/Ph/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/2/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52409619/mt/1797191327/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgGsYguvSKl4N9LvjvHLOy7pOYNGbrlmg53AVNcbB0xDgCIQDdNv4PAi7cCmNQiyT6ilq-J_OTnvemM7anDU2SqNYEQQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgYyWgd-ftLFMBh6FzdzoY_0jPUeCbZ96tKQgqPeD1OYgCICOwhw5N5jjec8ISdCTy_HlB0Ir_Q4lTgj-wA4fIEUXo/playlist/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CN 24/7" tvg-logo="" group-title="NOTICIAS - ARGENTINA",CN 24/7
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="IP Noticias" tvg-logo="" group-title="NOTICIAS - ARGENTINA",IP Noticias
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797198839/ei/l78ea-e3DamiobIPi9u0yAk/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb9qQmL0BKIHu6zx_SmgM7QQJ0RA8egrAayjea0zvZ2GqrCqas3SGT4QgRs5-yJn6dfXMnYgIS94/spc/nfZ8Zl3kPPERB0RJu1ztoCxepdc1WRP5dX5Ezxw_L7v9oWlf7HBQ6S1o56dp/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1807750/met/1797177239,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pcm2cms/yes/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797176692/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAIlGhZQbqZxZlrSPRnIRO7_zJDiag0f0e5rhXY5IWMrlAiEAh-Xmc3JVlAMh2ZUtBnZRAJN9KR1u_gqAuxCG8paNib8%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms/lsig/APaTxxMwRQIhALJbzUwlpZ9rbV0FL5p-ccts6_kznC4737yITt-O4OJnAiBmXkjUsUu28TymlxNdqWhdnXU8rvVzoE6zl5YjS7ao1g%3D%3D/playlist/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="IP Noticias" tvg-logo="" group-title="NOTICIAS - ARGENTINA",IP Noticias (2)
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797206352/ei/8Nwea9OXDYOxobIP-cuh2QM/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgll8KV5BR_ogrr7WdFRpUuHnGRw_MrMhJ6tzaagtMEMS0Ei2qMrULECTTxl_pDQKOrT56r21mX/spc/nfZ8ZrrbjlOZb4I_MmnlZHGsyYqXD1HKeYAvZOs71aB9nRfi0OqHzOHGdzuS/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1826625/met/1797184752,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52409619/mt/1797184134/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAP1NquJ3ktVejzmMOTytB3fXseDQQbtQd4O3dCAhz_b5AiEAyrQsROVUFFNkfstLQzbOnqW-8qjJEiSXXMx_yr2WjSQ%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhALjROzO_t0cBj6nEgHFMGyhaKKJ9_FkDn8Cvl-KjVsfiAiEAkIOXIIl7F_xy8et49fQ5EB6ywbhQiS0GHgJiXytonQ0%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797213290/ei/Cvgea7eaEpaK-LAP3JfuqAU/ip/2803:9800:9202:7f45:7ec5:250:d2cb:2aea/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCj95QQdj92HdDtKfN8yXLHYy1JGYnlvRPJSzWI0401qxmf2juQMKKrWNEp4PKilUcTNS6UlyQTw/spc/nfZ8ZufVTMAVssEZWjR5S4tzbS9UVrU6a2Qs7er-W5E5RCZro8txcl1ScA0h/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1958000/met/1797191690,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227522,52409619/mt/1797191088/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAOYyXkipWuJ70PJqZrEa8P7D39yfPirnD40mHvBmtMHyAiA_nM0HkPKe7HzchM8fdRGpXiO4n-EKTqot4mNyAlT7Kg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgN7t0YOl22zls8uHUPWmfphe5bQD67mh8vq1-30xA0RACIFcYluuocMqzy22UrZuxdnqc9a-bKJtEeJYT5CXPkyim/playlist/index.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="Canal TDC" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 #EXTINF:-1 tvg-id="CatamarcaTV.ar@SD" tvg-name="Catamarca TV" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Catamarca TV
@@ -418,14 +412,15 @@ http://181.224.200.5:2277/play/aa07/index.m3u8
 #EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (2)
 http://190.61.101.11:7050/play/a09k/index.m3u8?hls
 #EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham.m3u8
-#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (4)
 http://181.224.255.210:8001/play/a0sd/index.m3u8
-#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (5)
-http://181.119.185.32:8000/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (6)
+#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (4)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
+#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (5)
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://181.118.156.46:8000/play/a04g/index.m3u8
+#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/240px-ESPN_wordmark.svg.png" group-title="DEPORTES - ARGENTINA",ESPN (6)
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://205.235.6.29:8000/play/a0zf/index.m3u8
 #EXTINF:-1 tvg-id="ESPN 2.ar" tvg-name="ESPN 2" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343621/dvoznks55wyxhidxt5tz.png" group-title="DEPORTES - ARGENTINA",ESPN 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8
@@ -436,10 +431,11 @@ http://45.5.118.152:8000/play/a04k/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 2 (4)
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://170.247.204.9:8000/play/a04g/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES - ARGENTINA",ESPN 2 (5)
-http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-#EXTINF:-1 tvg-id="ar#espn-2" tvg-name="ESPN 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES - ARGENTINA",ESPN 2 (6)
+#EXTINF:-1 tvg-id="ar#espn-2" tvg-name="ESPN 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES - ARGENTINA",ESPN 2 (5)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 2 (6)
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://200.10.30.241:8000/play/a01r/index.m3u8
 #EXTINF:-1 tvg-id="Canal.ESPN.3.(Argentina).ar" tvg-name="ESPN 3" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343670/ypj5fzsecjbhs6itvldj.png" group-title="DEPORTES - ARGENTINA",ESPN 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8
@@ -464,8 +460,8 @@ http://177.53.153.21:8000/play/a168/index.m3u8
 http://45.5.117.57:8200/play/a02c/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 4 (5)
 http://45.5.118.152:8000/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 4 (6)
-http://45.5.117.57:8200/play/a01g/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="DEPORTES - ARGENTINA",ESPN 4 (6)
+http://190.61.101.11:7050/play/a08p/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 5
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://158.172.217.18:8000/play/a01h/index.m3u8
@@ -479,7 +475,7 @@ http://181.119.185.32:8000/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 5 (5)
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486900
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 5 (6)
-https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487067
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486900
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 6
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://181.78.21.38:8000/play/a05i/index.m3u8
@@ -492,7 +488,7 @@ http://190.61.101.11:7050/play/a05e/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 6 (5)
 https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487068
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 6 (6)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487068
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486901
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="" group-title="DEPORTES - ARGENTINA",ESPN 7
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://192.141.98.91:8000/play/a1pq/index.m3u8
@@ -865,8 +861,8 @@ http://181.78.21.38:8000/play/a09o/index.m3u8
 http://181.224.200.5:2277/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="PELICULAS Y SERIES - LATAM",Cinecanal (5)
 http://181.119.177.253:8000/play/a0eh/index.m3u8
-#EXTINF:-1 tvg-id="Canal Cinecanal HD" tvg-name="Cinecanal" tvg-logo="https://cdn.mitvstatic.com/channels/hn_cinecanal_m.png?raw=true" group-title="PELICULAS Y SERIES - LATAM",Cinecanal (6)
-http://168.196.127.137:6001/play/a08r/index.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.sv" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="PELICULAS Y SERIES - LATAM",Cinecanal (6)
+http://190.108.83.69:8000/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Universal TV" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Universal TV
 http://201.240.104.137:8000/play/a09t/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Universal TV" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Universal TV (2)
@@ -875,10 +871,10 @@ http://200.115.120.1:8000/play/ca142/index.m3u8
 http://181.224.200.5:2277/play/a0ak/index.m3u8
 #EXTINF:-1 tvg-id="UniversalTV.sv" tvg-name="Universal TV" tvg-logo="https://i.imgur.com/jnjvR5f.png" group-title="PELICULAS Y SERIES - LATAM",Universal TV (4)
 http://190.61.101.11:7050/play/a068/index.m3u8?hls
-#EXTINF:-1 tvg-id="UniversalTV.sv" tvg-name="Universal TV" tvg-logo="https://i.imgur.com/jnjvR5f.png" group-title="PELICULAS Y SERIES - LATAM",Universal TV (5)
-http://186.33.1.71:8000/play/a0ih/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Universal TV" tvg-logo="http://127.0.0.1/" group-title="PELICULAS Y SERIES - LATAM",Universal TV (6)
+#EXTINF:-1 tvg-id="" tvg-name="Universal TV" tvg-logo="http://127.0.0.1/" group-title="PELICULAS Y SERIES - LATAM",Universal TV (5)
 https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487156
+#EXTINF:-1 tvg-id="" tvg-name="Universal TV" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Universal TV (6)
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486989
 #EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Studio Universal
 http://209.14.108.65:8000/play/a08e/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Studio Universal (2)
@@ -902,8 +898,8 @@ https://cdnbarinas.tvzamora.com/warner/index.m3u8
 http://201.240.104.137:8000/play/wch/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@South" tvg-name="Warner Channel" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Warner Channel (5)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
-#EXTINF:-1 tvg-id="WarnerChannel.sv" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="PELICULAS Y SERIES - LATAM",Warner Channel (6)
-http://181.78.4.253:11003/play/a0cq/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Warner Channel" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Warner Channel (6)
+http://181.224.200.5:2277/play/a01g/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AMC Series" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",AMC Series
 http://181.66.249.246:8000/play/a0i7/index.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us@Panregional" tvg-name="AMC Series" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",AMC Series (2)
@@ -952,8 +948,8 @@ http://45.186.254.75:8000/play/a04c/index.m3u8
 http://38.224.231.176:8000/play/a026/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Comedy Central (5)
 http://181.66.249.246:8000/play/a0iu/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Comedy Central (6)
-http://152.231.29.139:8000/play/a09b/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.ni" tvg-name="Comedy Central" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="PELICULAS Y SERIES - LATAM",Comedy Central (6)
+http://205.235.6.29:8000/play/a0y7/index.m3u8?hls
 #EXTINF:-1 tvg-id="FX.us" tvg-name="FX" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",FX
 http://192.141.98.91:8000/play/a0z5/index.m3u8
 #EXTINF:-1 tvg-id="FX.us" tvg-name="FX" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",FX (2)
@@ -981,9 +977,9 @@ http://190.108.83.69:8000/play/a04a/index.m3u8
 #EXTINF:-1 tvg-id="Sony.sv" tvg-name="Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="PELICULAS Y SERIES - LATAM",Sony Channel (4)
 http://181.119.177.253:8000/play/a03z/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sony Channel" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Sony Channel (5)
-http://181.78.8.199:8000/play/a0k6/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sony Channel" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Sony Channel (6)
 http://181.224.200.5:2277/play/a01f/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-name="Sony Channel" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Sony Channel (6)
+http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="CineSony.us@SD" tvg-name="Cine Sony" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.us@SD" tvg-name="Cine Sony" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Cine Sony (2)
@@ -1078,8 +1074,8 @@ http://45.186.254.75:8000/play/a0h6/index.m3u8
 http://138.121.15.230:9002/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lifetime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="PELICULAS Y SERIES - LATAM",Lifetime (5)
 http://138.117.110.151:8000/play/a0e6/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Lifetime" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Lifetime (6)
-http://181.119.185.32:8000/play/a012/index.m3u8
+#EXTINF:-1 tvg-id="Lifetime.sv" tvg-name="Lifetime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="PELICULAS Y SERIES - LATAM",Lifetime (6)
+http://45.5.116.228:8000/play/a06a/index.m3u8
 #EXTINF:-1 tvg-id="Cinelatino.sv" tvg-name="Cine Latino" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="PELICULAS Y SERIES - LATAM",Cine Latino
 http://45.186.106.207:8000/play/a02i/index.m3u8
 #EXTINF:-1 tvg-id="Cinelatino.sv" tvg-name="Cine Latino" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="PELICULAS Y SERIES - LATAM",Cine Latino (2)
@@ -1118,10 +1114,10 @@ http://38.224.48.4:8000/play/a0s3/index.m3u8
 http://45.5.57.58:8000/play/a030/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-name="Golden Edge" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="PELICULAS Y SERIES - LATAM",Golden Edge (4)
 http://181.78.8.199:8000/play/a0ab/index.m3u8
-#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-name="Golden Edge" tvg-logo="http://127.0.0.1/" group-title="PELICULAS Y SERIES - LATAM",Golden Edge (5)
-https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487085
-#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-name="Golden Edge" tvg-logo="http://127.0.0.1/" group-title="PELICULAS Y SERIES - LATAM",Golden Edge (6)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487085
+#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-name="Golden Edge" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Golden Edge (5)
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486918
+#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-name="Golden Edge" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Golden Edge (6)
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486918
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",Distrito Comedia
 https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.gt" tvg-name="Distrito Comedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="PELICULAS Y SERIES - LATAM",Distrito Comedia (2)
@@ -1180,8 +1176,8 @@ http://38.65.175.84:8000/play/a0cv/index.m3u8
 http://200.59.191.177:8000/play/a00m/index.m3u8?hls
 #EXTINF:-1 tvg-id="HBOPlus.ni" tvg-name="HBO Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="PELICULAS Y SERIES - LATAM",HBO Plus (5)
 http://45.5.117.188:8000/play/a011/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="HBO Plus" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",HBO Plus (6)
-http://181.119.185.32:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HBO Plus" tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a05s.png" group-title="PELICULAS Y SERIES - LATAM",HBO Plus (6)
+http://45.5.117.57:8200/play/a05s/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamily.gt" tvg-name="HBO Family" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="PELICULAS Y SERIES - LATAM",HBO Family
 http://168.194.103.219:2550/play/a04v/index.m3u8
 #EXTINF:-1 tvg-id="HBO FAMILY.ar" tvg-name="HBO Family" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344187/kzwx3nq6xbfdtbeobib5.png" group-title="PELICULAS Y SERIES - LATAM",HBO Family (2)
@@ -1205,10 +1201,10 @@ http://177.53.152.117:8000/play/a06a/index.m3u8
 https://joy.nx-pc.edge-apps.net/hls/89n4a-hpa03-mpaah-1jdi4.m3u8
 #EXTINF:-1 tvg-id="HBOSignature.gt" tvg-name="HBO Signature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" group-title="PELICULAS Y SERIES - LATAM",HBO Signature (4)
 http://190.60.59.60:8000/play/a0pd/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="HBO Signature" tvg-logo="http://127.0.0.1/" group-title="PELICULAS Y SERIES - LATAM",HBO Signature (5)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487092
-#EXTINF:-1 tvg-id="" tvg-name="HBO Signature" tvg-logo="http://127.0.0.1/" group-title="PELICULAS Y SERIES - LATAM",HBO Signature (6)
-https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487092
+#EXTINF:-1 tvg-id="" tvg-name="HBO Signature" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",HBO Signature (5)
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486925
+#EXTINF:-1 tvg-id="" tvg-name="HBO Signature" tvg-logo="" group-title="PELICULAS Y SERIES - LATAM",HBO Signature (6)
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486925
 #EXTINF:-1 tvg-id="HBO MUNDI.ar" tvg-name="HBO Mundi" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344600/z0ecxrdo1hm2paiy4vab.png" group-title="PELICULAS Y SERIES - LATAM",HBO Mundi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/c5o8j-78n4c-apc1g-j3ph5.m3u8
@@ -1644,7 +1640,7 @@ http://38.224.231.176:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" tvg-logo="" group-title="INFANTILES - LATAM",Cartoon Network (5)
 http://45.186.254.75:8000/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.sv" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="INFANTILES - LATAM",Cartoon Network (6)
-http://186.148.182.83:8000/play/a09z/index.m3u8
+http://190.108.83.69:8000/play/a08g/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-name="Boomerang" tvg-logo="" group-title="INFANTILES - LATAM",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.ni" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="INFANTILES - LATAM",Nickelodeon
@@ -1695,7 +1691,7 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.sv" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="INFANTILES - LATAM",Disney Channel (5)
 http://205.235.6.29:8000/play/a0zp/index.m3u8?hls
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel" tvg-logo="" group-title="INFANTILES - LATAM",Disney Channel (6)
-http://45.185.163.75:8000/play/a02j/index.m3u8
+http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Discovery Kids" tvg-logo="" group-title="INFANTILES - LATAM",Discovery Kids
 http://38.225.117.1:9005/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-name="Discovery Kids" tvg-logo="" group-title="INFANTILES - LATAM",Discovery Kids (2)
@@ -1890,8 +1886,8 @@ http://152.231.29.139:8000/play/a0dh/index.m3u8
 http://181.119.185.32:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-id="HISTORY.CHANNEL.co" tvg-name="History Channel" tvg-logo="http://127.0.0.1/" group-title="DOCUMENTALES",History Channel (5)
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487097
-#EXTINF:-1 tvg-id="HISTORY.CHANNEL.co" tvg-name="History Channel" tvg-logo="http://127.0.0.1/" group-title="DOCUMENTALES",History Channel (6)
-https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487097
+#EXTINF:-1 tvg-id="HISTORY.CHANNEL.co" tvg-name="History Channel" tvg-logo="" group-title="DOCUMENTALES",History Channel (6)
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486930
 #EXTINF:-1 tvg-id="NatGeo.us" tvg-name="National Geographic" tvg-logo="" group-title="DOCUMENTALES",National Geographic
 http://209.14.108.65:8000/play/a08t/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-name="National Geographic" tvg-logo="" group-title="DOCUMENTALES",National Geographic (2)
@@ -1927,8 +1923,8 @@ https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486834
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486834
 #EXTINF:-1 tvg-id="Canal.History.2.(Chile).cl" tvg-name="H2" tvg-logo="" group-title="DOCUMENTALES",H2 (5)
 https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486929
-#EXTINF:-1 tvg-id="Canal.History.2.(Chile).cl" tvg-name="H2" tvg-logo="http://127.0.0.1/" group-title="DOCUMENTALES",H2 (6)
-https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487005
+#EXTINF:-1 tvg-id="Canal.History.2.(Chile).cl" tvg-name="H2" tvg-logo="" group-title="DOCUMENTALES",H2 (6)
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486929
 #EXTINF:-1 tvg-id="" tvg-name="Discovery Theater" tvg-logo="" group-title="DOCUMENTALES",Discovery Theater
 http://45.186.254.75:8000/play/a0fp/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us@SD" tvg-name="Discovery Theater" tvg-logo="" group-title="DOCUMENTALES",Discovery Theater (2)
@@ -1949,10 +1945,10 @@ https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 http://186.148.182.83:8000/play/a07i/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.ni" tvg-name="Discovery Science" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="DOCUMENTALES",Discovery Science (4)
 http://200.59.191.177:8000/play/a0qk/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Discovery Science" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="DOCUMENTALES",Discovery Science (5)
-http://138.117.110.151:8000/play/a0dz/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Discovery Science" tvg-logo="" group-title="DOCUMENTALES",Discovery Science (6)
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Science" tvg-logo="" group-title="DOCUMENTALES",Discovery Science (5)
 http://45.5.118.152:8000/play/a0ef/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.ni" tvg-name="Discovery Science" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="DOCUMENTALES",Discovery Science (6)
+http://45.130.161.15:8000/play/a00f/index.m3u8
 #EXTINF:-1 tvg-id="Documentales.us" tvg-name="Discovery World" tvg-logo="" group-title="DOCUMENTALES",Discovery World
 http://38.224.231.176:8000/play/a02i/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.sv" tvg-name="Discovery World" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="DOCUMENTALES",Discovery World (2)
@@ -2004,7 +2000,7 @@ http://38.224.231.176:8000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Discovery.Turbo.(Latinoamérica).cl" tvg-name="Discovery Turbo" tvg-logo="http://127.0.0.1/" group-title="DOCUMENTALES",Discovery Turbo (5)
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487006
 #EXTINF:-1 tvg-id="Canal.Discovery.Turbo.(Latinoamérica).cl" tvg-name="Discovery Turbo" tvg-logo="" group-title="DOCUMENTALES",Discovery Turbo (6)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486837
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486837
 #EXTINF:-1 tvg-id="" tvg-name="Home & Health" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Home & Health
 http://45.170.130.224:8000/play/a02f/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Home & Health" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Home & Health (2)
@@ -2042,7 +2038,7 @@ http://45.182.22.53:8000/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="El Gourmet" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",El Gourmet (5)
 http://45.5.118.152:8000/play/a03g/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="El Gourmet" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",El Gourmet (6)
-http://138.121.15.230:9002/EL-GOURMET/index.m3u8
+https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
 #EXTINF:-1 tvg-id="TLC.sv" tvg-name="TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="LIFESTYLE Y VARIEDADES",TLC
 http://179.60.224.196:8000/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",TLC (2)
@@ -2078,10 +2074,10 @@ http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 http://201.240.104.137:8000/play/mtvm/index.m3u8
 #EXTINF:-1 tvg-id="MTV.sv" tvg-name="MTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="LIFESTYLE Y VARIEDADES",MTV (4)
 http://181.79.87.130:8000/play/a0en/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="MTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",MTV (5)
-http://181.119.185.32:8000/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",MTV (6)
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",MTV (5)
 https://streaming.onnethn.com/MTV/playlist.m3u8
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",MTV (6)
+https://cdnbarinas.tvzamora.com/mtv/index.m3u8
 #EXTINF:-1 tvg-id="HOLA TV.ar" tvg-name="Hola TV" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345815/asgjcf2jzh98oxnxkqx9.png" group-title="LIFESTYLE Y VARIEDADES",Hola TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/cl7lf-54530-2egee-p14da.m3u8
@@ -2105,8 +2101,8 @@ http://45.188.229.33:8000/play/a1ap/index.m3u8
 http://187.245.231.226:8000/play/a0nz/index.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-name="E! Entertainment" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",E! Entertainment (5)
 https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="E! Entertainment" tvg-logo="http://127.0.0.1/" group-title="LIFESTYLE Y VARIEDADES",E! Entertainment (6)
-https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/487007
+#EXTINF:-1 tvg-id="" tvg-name="E! Entertainment" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",E! Entertainment (6)
+https://nubtv.xyz:443/Mary971/JJ5yD6ReyEuM/486838
 #EXTINF:-1 tvg-id="0534" tvg-name="Canal de la Música" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Canal de la Música
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g1.mc-slo.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/Playlist.m3u8?sense=true
@@ -2119,10 +2115,10 @@ http://190.108.83.69:8000/play/a00q/index.m3u8
 http://200.59.191.177:8000/play/a00n/index.m3u8?hls
 #EXTINF:-1 tvg-id="HTVLive.do@SD" tvg-name="HTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",HTV (4)
 https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="HTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",HTV (5)
-http://181.119.185.32:8000/play/a01e/index.m3u8
-#EXTINF:-1 tvg-id="HTV.us@SD" tvg-name="HTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",HTV (6)
-http://45.171.64.30:6060/play/a012/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us@SD" tvg-name="HTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",HTV (5)
+https://streaming.onnethn.com/HTV/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HTV" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",HTV (6)
+http://181.224.255.210:8001/play/a0qo/index.m3u8
 #EXTINF:-1 tvg-id="CANAL A.ar" tvg-name="Canal á" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684348098/nvcumj4q8bkqiryclisr.png" group-title="LIFESTYLE Y VARIEDADES",Canal á
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/k0eh2-j12j2-35nn-1dmde.m3u8
@@ -2136,18 +2132,18 @@ https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Pl
 http://45.188.229.33:8000/play/a1cn/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/daystar-us.png" group-title="LIFESTYLE Y VARIEDADES",Daystar
 http://38.224.231.176:8000/play/a072/index.m3u8
-#EXTINF:-1 tvg-id="DaystarTV.us@WSLFLD" tvg-name="Daystar" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Daystar (2)
-https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
-#EXTINF:-1 tvg-id="DaystarTV.us@SD" tvg-name="Daystar" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Daystar (3)
+#EXTINF:-1 tvg-id="DaystarTV.us@SD" tvg-name="Daystar" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Daystar (2)
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-espanol/logo_20251209_232554_70.png" group-title="LIFESTYLE Y VARIEDADES",Daystar (4)
+#EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-espanol/logo_20251209_232554_70.png" group-title="LIFESTYLE Y VARIEDADES",Daystar (3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8?ads.vf=pZi5TZqLjCe
-#EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-tv/logo_20251209_232020_69.png" group-title="LIFESTYLE Y VARIEDADES",Daystar (5)
+#EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-tv/logo_20251209_232020_69.png" group-title="LIFESTYLE Y VARIEDADES",Daystar (4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8?ads.vf=q2ngqWAE_Yu
-#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5" tvg-name="Daystar" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="LIFESTYLE Y VARIEDADES",Daystar (6)
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5" tvg-name="Daystar" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="LIFESTYLE Y VARIEDADES",Daystar (5)
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5/?X-Plex-Token=55obsA5N6WoFss7R9XLx
+#EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Daystar (6)
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5/?X-Plex-Token=maVxhjxP-eY_wTqiAhui
 #EXTINF:-1 tvg-id="CANAL RURAL.ar" tvg-name="Canal Rural" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344744/pqumpg7ubdiyzmozdwsr.png" group-title="LIFESTYLE Y VARIEDADES",Canal Rural
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/465a1-enb61-ad17j-55bp2.m3u8
