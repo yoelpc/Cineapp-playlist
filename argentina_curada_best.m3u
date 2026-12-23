@@ -19,12 +19,12 @@ https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="Net TV" tvg-logo="" group-title="AIRE - ARGENTINA",Net TV
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.El.Doce.(Córdoba).ar" tvg-name="El Doce" tvg-logo="" group-title="AIRE - ARGENTINA",El Doce
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798020074/ei/ikcra8WdOdSo1sQP0LqEYQ/ip/2803:9800:9202:7f45:a5bc:dc48:9b52:b90c/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCiQ6Zzju0hMOfb9sulnOsYT5C2ze9nbU2qCmV8GFLJEWRl-6lUEfhHTyCLYw-0twkVG_4ioG2fz/spc/nfZ8ZlWJENmjJh-pTh4uTNP7cgbuxmAN2TAAsfCQZP0flJWkUyNtiLXgM_MM/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2020125/met/1797998475,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52338435/mt/1797997979/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgVc3wCmTrsCRzemBdMn-6K5c_k3ifJ6Vx7zE61n4d5loCIAziE6xey1dAsuYiVYFAYTDlCWes_IPKSESG-vKemHzo/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAMWQ2_fzjfL6VPi3gkgfudTGnEYjjGPBDZ48kSuVJC8nAiAf2fPgtjNv2UNHMOi2Jo4STrWMpbjczkaheLjvCE_T7g%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798010488/ei/GCIra8aICdzL1sQPlYGh4A0/ip/2803:9800:9202:7f45:a5bc:dc48:9b52:b90c/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgJBH1ibvHwVWfBKVp3DSJ3z7lIzpFfUTJCC1_rqDAj0Z0IKaFDHZQIrpneQa42Eh_l-ltA1Zt6/spc/nfZ8ZlkYZcZSC7I4CxtZj06rjVroNXbGTQi2QxVCHzhDmn4JN9-HBcGiI4le/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2008250/met/1797988888,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227522/mt/1797988378/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAKvhopJ-6iMjfNKkf8r7ywG4OTyDskQg23RXhmxKqCiKAiB5-tJnkVhbNv4aTbZRFhgbSISYWCojmqDUqo4JBzMKAA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAN9UDvdVtyKPGj9MoC17J2IXLMJbuD49_pfe0iih4C5oAiBgeStV-eHOAgDbZtLIBzFSGOgKRvC8QUVAH9gUeRG7vw%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="Telefe Tucumán" tvg-logo="" group-title="AIRE - ARGENTINA",Telefe Tucumán
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="Telefe Salta" tvg-logo="" group-title="AIRE - ARGENTINA",Telefe Salta
-https://canal11saltatv.unpocodeawita.workers.dev
+https://canal11saltatv.unpocodeawita.workers.dev/
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Mendoza" tvg-logo="" group-title="AIRE - ARGENTINA",Canal 9 Mendoza
 https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Aire de Santa Fe" tvg-logo="" group-title="AIRE - ARGENTINA",Aire de Santa Fe
@@ -42,7 +42,7 @@ http://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 13 Jujuy" tvg-logo="" group-title="AIRE - ARGENTINA",Canal 13 Jujuy
 https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 7 Catamarca" tvg-logo="" group-title="AIRE - ARGENTINA",Canal 7 Catamarca
-https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8
 #EXTINF:-1 tvg-id="5tv.ar@SD" tvg-name="5tv" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",5tv
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-name="ABTV Bariloche" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",ABTV Bariloche
@@ -75,8 +75,6 @@ https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal9Link.ar@SD" tvg-name="Canal 9 Link" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 9 Link
 https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal10Goya.ar@SD" tvg-name="Canal 10 Goya" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 10 Goya
-https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 #EXTINF:-1 tvg-id="Canal6Posadas.ar@SD" tvg-name="Canal 6 Posadas" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 6 Posadas
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Salta.ar@SD" tvg-name="Canal 7 Salta" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 7 Salta
@@ -87,6 +85,8 @@ http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7TV.ar@SD" tvg-name="Canal 7 TV" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 7 TV
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalPulpoTV.ar@SD" tvg-name="Canal Pulpo TV" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal Pulpo TV
+https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 tvg-id="Canal10MardelPlata.ar@SD" tvg-name="Canal 10 Mar del Plata" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 10 Mar del Plata
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
@@ -210,7 +210,7 @@ https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CN 24/7" tvg-logo="" group-title="NOTICIAS - ARGENTINA",CN 24/7
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="IP Noticias" tvg-logo="" group-title="NOTICIAS - ARGENTINA",IP Noticias
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798020035/ei/Y0cra_HvAsGP-LAP1rTe-AI/ip/2803:9800:9202:7f45:a5bc:dc48:9b52:b90c/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCiTsUZM7HEtBqRU82wt-SQjeVmacv7xDMri48Id3-aHCudXQzn7H42TJOmu0BeqvQpu-q-deQIT/spc/nfZ8Zu6EALBybY-4A3iYAs00ZsKyHV15Uf4qr9CPOUG2jPFwPKI8YBTYvxVr/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2100000/met/1797998435,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1797997735/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgM6pIskiDivSdaZjH4gdzgw4HT0VDWLW9Eaa1gPzAKkUCIE61HJURhQjxe0IW1BKI25PJql9gyJLwOyD-LLyduwBx/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAOkUqKVGMbxfzRenCVb3impkEkWeJ8bm1mOQcNcCyYTIAiBnQb2MrYCuMwuDgWA0MYB_4aUav6SO4A8YZFMNl-HGmw%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798032119/ei/l3Yra9KQDO6iobIP46Gf4QE/ip/2803:9800:9202:7f45:a5bc:dc48:9b52:b90c/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCiU48EtiK5kk9WtuyLYNdG-2aGUfcvCVuXb3zaln8eiMkBT9G_l--PM34x2S-VFVm4k7_6f5pDJ/spc/nfZ8ZhVXzW-boQJoN2d2uSanzMuKywJXWLbFVH-5_BtS6UcCLvUznnlCoGod/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2147125/met/1798010519,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521/mt/1798010210/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhANiDt2NL_28nigXoJcwrr0RShcucIqBTMwq1KNbvNNvlAiAX9Bp-M2bLCL9PJUy_hrmqG8kpKELOkb5H5_Yd1OqIEQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgNq7ZzddQKpqEC686i_uxbrppUinLCsjC3xVUBf-JuuQCIQDtcLpv-78fTYSyvOJ4IbZfwMQ59vYzUVvzYlUGuAk6rA%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="CatamarcaTV.ar@SD" tvg-name="Catamarca TV" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Catamarca TV
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-name="Mercurio Noticias" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Mercurio Noticias
@@ -296,19 +296,19 @@ https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN (Alt)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN (Alt)
 http://187.245.231.226:8000/play/a0tj/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN (INT)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486904
+http://a30c858f.ottolok.net/iptv/ULNG8ZG7M8KEV6/19060/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 (INT)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486897
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487064
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (Alt)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 (Alt)
 http://187.245.231.226:8000/play/a0tk/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 3 (INT)
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486898
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 4 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4 (INT)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487066
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486899
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 5 (INT)
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486900
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 6 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 6 (INT)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486901
+https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487068
 #EXTINF:-1 tvg-id="" tvg-name="TNT Sports (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports (INT)
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486974
 #EXTINF:-1 tvg-id="" tvg-name="DSports Uruguay Premium" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports Uruguay Premium
@@ -321,54 +321,58 @@ http://45.5.118.152:8000/play/a0ah/index.m3u8
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486976
 #EXTINF:-1 tvg-id="" tvg-name="Claro Sports 1 HD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 1 HD
 http://45.5.118.152:8000/play/a0bi/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 2]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 2]
+#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 2]
 http://190.117.20.37:8000/play/a08d/index.m3u
 #EXTINF:-1 tvg-id="" tvg-name="Fox Sports 3 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Fox Sports 3 (INT)
 http://200.115.120.1:8000/play/ca150/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 3]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 3]
+#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 3]
 http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD (México)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD (México)
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD (México)" tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD (México)
 http://181.119.177.253:8000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (Colombia)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 (Colombia)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN Premium (INT)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/487072
-#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 4]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 4]
+#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 4]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 4]
 http://45.186.254.75:8000/play/a0en/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 (South)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 3 (South)
 http://38.250.174.39:8199/play/a01l/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 4 (South)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4 (South)
 http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD (México) [Opc.2]" tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD (México) [Opc.2]
+http://170.244.209.30:8000/play/a025/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN (Colombia)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN (Colombia)
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DSports [Opc. 1]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports [Opc. 1]
 http://38.252.208.34:40000/play/a0at/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Claro Sports HD (México) [Opc.2]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports HD (México) [Opc.2]
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports HD (México) [Opc.2]" tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports HD (México) [Opc.2]
 http://187.245.231.227:8000/play/a0qe/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium[Opc.2]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium[Opc.2]
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium[Opc.2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium[Opc.2]
 http://190.83.15.112:8000/play/a09e/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN HD - (Opc.3)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN HD - (Opc.3)
+#EXTINF:-1 tvg-id="" tvg-name="ESPN HD - (Opc.3)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN HD - (Opc.3)
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Claro Sports HD (México) [Opc.3]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports HD (México) [Opc.3]
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports HD (México) [Opc.3]" tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports HD (México) [Opc.3]
 http://201.207.54.159:8000/play/a06l/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5 SD (Opc.2)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 5 SD (Opc.2)
 http://192.141.98.91:8000/play/a1om/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD (México) [Opc.3]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD (México) [Opc.3]
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports SD [Opc.3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports SD [Opc.3]
+http://190.119.205.14:8000/play/a11f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD (México) [Opc.3]" tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD (México) [Opc.3]
 http://201.207.54.159:8000/play/a06m/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5HD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 5HD
 http://45.186.254.75:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN (Perú)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN (Perú)
+#EXTINF:-1 tvg-id="" tvg-name="ESPN (Perú)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN (Perú)
 http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN OpciÃ³n 1" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN OpciÃ³n 1
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium[Opc.3]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium[Opc.3]
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium[Opc.3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium[Opc.3]
 http://190.108.83.69:8000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 OpciÃ³n 2" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 OpciÃ³n 2
 http://45.5.118.152:8000/play/a04k/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 6HD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 6HD
 http://190.108.83.69:8000/play/a02w/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (Opc.2)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 (Opc.2)
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (Opc.2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 (Opc.2)
 http://181.119.177.253:8000/play/a0cl/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 OpciÃ³n 3" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 OpciÃ³n 3
 http://38.19.41.143:8000/play/a0dj/index.m3u8
@@ -378,7 +382,7 @@ http://158.172.217.18:8000/play/a023/index.m3u8
 http://45.188.229.33:8000/play/a137/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 OpciÃ³n 4" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 OpciÃ³n 4
 http://45.188.229.33:8000/play/a1ko/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD (Opc.2)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4 HD (Opc.2)
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD (Opc.2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4 HD (Opc.2)
 http://200.59.191.177:8000/play/a0pz/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 4HD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4HD
 http://186.33.57.100:8000/play/a1rn/index.m3u8
@@ -386,21 +390,23 @@ http://186.33.57.100:8000/play/a1rn/index.m3u8
 http://38.19.41.143:8000/play/a05v/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 OpciÃ³n 1" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 2 OpciÃ³n 1
 http://177.53.153.21:8000/play/a146/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN extra" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN extra
+http://38.65.175.84:8000/play/a0kf/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 OpciÃ³n 1" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 3 OpciÃ³n 1
 http://45.188.229.33:8000/play/a1ad/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium HD (Opc.2)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN Premium HD (Opc.2)
 http://45.172.218.130:8000/play/a17a/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 HD (Feed)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 3 HD (Feed)
 http://181.119.177.253:8000/play/a0cm/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD (Feed)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4 HD (Feed)
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD (Feed)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/250px-ESPN_4_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 4 HD (Feed)
 http://45.182.22.53:8000/play/a08p/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 5 HD (Feed)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 5 HD (Feed)
 http://181.119.177.253:8000/play/a04y/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 6 (Feed)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 6 (Feed)
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6 (Feed)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/1920px-ESPN_6_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 6 (Feed)
 http://45.182.22.53:8000/play/a08e/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="DSports DECO/ARG" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports DECO/ARG
+#EXTINF:-1 tvg-id="" tvg-name="DSports DECO/ARG" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/DSports_logo_2022.png/330px-DSports_logo_2022.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports DECO/ARG
 http://181.224.255.210:8001/play/a0s8/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="DSports ARG" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports ARG
+#EXTINF:-1 tvg-id="" tvg-name="DSports ARG" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/DSports_logo_2022.png/330px-DSports_logo_2022.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports ARG
 http://45.186.254.75:8000/play/a0en/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DSports 2 (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports 2 (INT)
 http://45.188.229.33:8000/play/a1ix/index.m3u8
@@ -601,8 +607,6 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691536d338cb
 https://jmp2.uk/plu-699762a0172a5c3296892d92.m3u8
 #EXTINF:-1 tvg-id="62d08af527ce19000731eaa0" tvg-name="La Familia del Barrio" tvg-logo="https://images.pluto.tv/channels/62d08af527ce19000731eaa0/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",La Familia del Barrio
 https://jmp2.uk/plu-62d08af527ce19000731eaa0.m3u8
-#EXTINF:-1 tvg-id="US4400006IX" tvg-name="Series K Edge" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4400006IX_20261201T052833SQUARE.png" group-title="CINE Y SERIES - FAST LATAM",Series K Edge
-https://jmp2.uk/stvp-US4400006IX
 #EXTINF:-1 tvg-id="6aa960fa5532ad57085cf7e4" tvg-name="La Niñera" tvg-logo="https://images.pluto.tv/channels/6aa960fa5532ad57085cf7e4/colorLogoPNG_1790087436804.png" group-title="CINE Y SERIES - FAST LATAM",La Niñera
 https://jmp2.uk/plu-6aa960fa5532ad57085cf7e4.m3u8
 #EXTINF:-1 tvg-id="63211ba9cad976000794f988" tvg-name="La Selección" tvg-logo="https://images.pluto.tv/channels/63211ba9cad976000794f988/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",La Selección
@@ -1079,6 +1083,5 @@ https://joy.nx-pc.edge-apps.net/hls/k0eh2-j12j2-35nn-1dmde.m3u8
 https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="" tvg-name="Daystar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/daystar-us.png" group-title="LIFESTYLE Y VARIEDADES",Daystar
 http://38.224.231.176:8000/play/a072/index.m3u8
-#EXTINF:-1 tvg-id="CANAL RURAL.ar" tvg-name="Canal Rural" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344744/pqumpg7ubdiyzmozdwsr.png" group-title="LIFESTYLE Y VARIEDADES",Canal Rural
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://joy.nx-pc.edge-apps.net/hls/465a1-enb61-ad17j-55bp2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal Rural" tvg-logo="" group-title="LIFESTYLE Y VARIEDADES",Canal Rural
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
