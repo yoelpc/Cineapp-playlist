@@ -19,7 +19,7 @@ https://g4.proy-hor.transport.edge-access.net:443/b16/ngrp:c7_vivo01_dai_source-
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="Net TV" tvg-logo="" group-title="AIRE - ARGENTINA",Net TV
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.El.Doce.(Córdoba).ar" tvg-name="El Doce" tvg-logo="" group-title="AIRE - ARGENTINA",El Doce
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798844213/ei/1do3a53IFJCyobIPjtSLuQo/ip/2803:9800:9202:7f45:7a6c:1db7:3d4e:b035/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgxmRv3aEPm3kEraUNWmTqg6RPmpWRuZTofMlwPL8_7vwC1HvSJ0PogIxTrRs6wePmpeFfbKCW5/spc/nfZ8ZqzQi4k5yGEXF6zRQpcF0PRceyWvmvGbz5wM3HormFsdOBHBI3CLSZRY/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1961750/met/1798822613,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798822120/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgf5Lnzvw4u0fPcc5XT89cteiN242HEZ82dQjnnrvBfhECIQCcAUxBGFQgg_R3X69xUAnNWdFjrZ5tBheOL8wGh7UcIg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgZAvuwEYxGkxUATRuw745pSdY8Yyzw-L4T45psPREvPoCIGSOdk1w1EBZ3ZovK9Uim4pSfUYKJNhU12xbBH2WkNGZ/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798829746/ei/UqI3a7P_EIvW1sQP7u3PkAc/ip/2803:9800:9202:7f45:7a6c:1db7:3d4e:b035/id/nndzeKDSjuc.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-ja5gv5g-5x2l.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCjlEkppsS_0PPoJ6RDi2CXw8L-cR113Nq6jS9SIAW4xfn1LTmi9GM-BJD7oiHjdwblS7PDwoTKO/spc/nfZ8Zp4W3KDBiliCje1AX8Czg9mN1homho2Xa6AROz5mNIzWqUaLPzYlRien/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2089750/met/1798808146,/mh/6s/mm/44/mn/sn-ja5gv5g-5x2l/ms/lva/mv/m/mvi/1/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227521/mt/1798807720/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAKnsWukvLspoqQ8JJ65p0uXbR-8EHghpnrButFecaLX1AiAoicjRZblwo56ur2n4xT-RGvNkMkNfLWlv8esdWGw7cA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhALPUfFEDSRa9GxmkE2TgVnlJSJUmclsFL3epGGvcnhXGAiEA0eFZ_AT8YPSpNADcbihpRrpzNv9CEq1cZwgMLtNPo7A%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="Telefe Tucumán" tvg-logo="" group-title="AIRE - ARGENTINA",Telefe Tucumán
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
@@ -39,10 +39,18 @@ https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 http://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 13 Jujuy" tvg-logo="" group-title="AIRE - ARGENTINA",Canal 13 Jujuy
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 7 Catamarca" tvg-logo="" group-title="AIRE - ARGENTINA",Canal 7 Catamarca
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="5tv.ar@SD" tvg-name="5tv" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",5tv
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-name="ABTV Bariloche" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",ABTV Bariloche
+https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-name="Argentinisima Satelital" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Argentinisima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-id="BragadoTV.ar@SD" tvg-name="Bragado TV" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Bragado TV
+https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8
+#EXTINF:-1 tvg-id="Canal3LaPampa.ar@SD" tvg-name="Canal 3 La Pampa" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 3 La Pampa
+https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3Tacural.ar@SD" tvg-name="Canal 3 Tacural" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 3 Tacural
 http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Canal4SanJuan.ar@SD" tvg-name="Canal 4 San Juan" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 4 San Juan
@@ -51,6 +59,8 @@ https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 #EXTINF:-1 tvg-id="Canal2NexTVRafaela.ar@SD" tvg-name="Canal 2 NexTV Rafaela" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 2 NexTV Rafaela
 https://edge.enhdtv.com/nexthd/index.m3u8
+#EXTINF:-1 tvg-id="Canal3LasHeras.ar@SD" tvg-name="Canal 3 Las Heras" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 3 Las Heras
+https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Posadas.ar@SD" tvg-name="Canal 4 Posadas" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 4 Posadas
 https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5TVChepes.ar@SD" tvg-name="Canal 5 TV Chepes" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 5 TV Chepes
@@ -61,6 +71,8 @@ https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3Pinamar.ar@SD" tvg-name="Canal 3 Pinamar" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 3 Pinamar
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
+#EXTINF:-1 tvg-id="Canal4Esquel.ar@SD" tvg-name="Canal 4 Esquel" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 4 Esquel
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-name="Canal 7 Jujuy" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 7 Jujuy
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Salta.ar@SD" tvg-name="Canal 7 Salta" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 7 Salta
@@ -75,6 +87,8 @@ http://arcast.net:1935/mp/mp/playlist.m3u8
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 #EXTINF:-1 tvg-id="Canal9Resistencia.ar@SD" tvg-name="Canal 9 Resistencia" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 9 Resistencia
 http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal7TV.ar@SD" tvg-name="Canal 7 TV" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 7 TV
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal10MardelPlata.ar@SD" tvg-name="Canal 10 Mar del Plata" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 10 Mar del Plata
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
@@ -106,6 +120,8 @@ https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
 #EXTINF:-1 tvg-id="Canal3Formosa.ar@SD" tvg-name="Canal 3 Formosa" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 3 Formosa
 https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8
+#EXTINF:-1 tvg-id="EcoTV.ar@SD" tvg-name="Eco TV" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Eco TV
+https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Jujuy.ar@SD" tvg-name="Canal 4 Jujuy" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",Canal 4 Jujuy
 https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-name="LAMIL35 TV" tvg-logo="" group-title="AIRE - PROVINCIAS Y LOCALES (AR)",LAMIL35 TV
@@ -197,7 +213,9 @@ https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CN 24/7" tvg-logo="" group-title="NOTICIAS - ARGENTINA",CN 24/7
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="IP Noticias" tvg-logo="" group-title="NOTICIAS - ARGENTINA",IP Noticias
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798844187/ei/u9o3a7Iw_Y34sA_rkqvoDA/ip/2803:9800:9202:7f45:7a6c:1db7:3d4e:b035/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCjSJkruXM_YoyEsGgvcXLpV8VVFZqQwpAo8WaAh7x65vG3b4H-5a2G97wLwN2QuyBFePMscypfc/spc/nfZ8Zg4gaX2CCIyO49PfUTG5WBZgKPvvrQtxMitNT4dOieoqaNOyZRqcTNwX/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1961750/met/1798822587,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227522/mt/1798822120/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgWKy8-hQJbsJK1D89BThKrsxkWhL1vT384XPdShZ21k8CIQDNiwZX2LZah-dl9qbpZKpnj4JUZuQBTm37pCzpgmZ_OA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAJ4ZCH6hqgE-jNIcto6LwhKOeP0jxrL92kf_q4vFrGNoAiBVxuh9IrPYScvnrqGlPi_cm4EQFjxVS5LnxTWHFm2Pbg%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798856008/ei/6Ag4a8TyCouSobIPh46SgA4/ip/2803:9800:9202:7f45:7e22:21bd:cc32:49b6/id/21UP3XoRIBU.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-ja5gv5g-5x2e.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyChq1qQbXlKAqJzwIhzu9EV38qlj2vFa0h-PAumYAS8ZraagKedpcFC7Kl3Bq3QY5cyjcH8vN2v4/spc/nfZ8ZmOEw_5blEQMtXIM6yWRhBT8rqEpE3VvCmCDsczAstyu7cNcRlZbeOyX/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1965625/met/1798834408,/mh/Ni/mm/44/mn/sn-ja5gv5g-5x2e/ms/lva/mv/m/mvi/3/pcm2cms/yes/pl/55/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227522/mt/1798833879/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAOTR-n8lLBKV66oHZz94xYCKyC-pkUOrwb_SNCqiDDeRAiEAg7Qm1V7ewy749GVyhURGLcjtXzRVf5CkHobX-MwLNDU%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms/lsig/APaTxxMwRQIgU6bcPrWLKORxftV9gIwzpmASglvhRwO0vGZvRKz_4tcCIQDf3OhH25OM5p-iS0oWwioFHYyo5QcnA9td_8DqT4yCbA%3D%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="CatamarcaTV.ar@SD" tvg-name="Catamarca TV" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Catamarca TV
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-name="Mercurio Noticias" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Mercurio Noticias
 https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="Canal TDC" tvg-logo="" group-title="NOTICIAS - ARGENTINA",Canal TDC
@@ -381,7 +399,7 @@ http://186.33.57.100:8000/play/a1rn/index.m3u8
 http://38.19.41.143:8000/play/a05v/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium HD Op. 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN Premium HD Op. 1
 http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
-#EXTINF:-1 tvg-id="" tvg-name="FOX Sports 2 (USA)[Opc.1]" tvg-logo="https://i.imgur.com/oG7HzEf.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",FOX Sports 2 (USA)[Opc.1]
+#EXTINF:-1 tvg-id="" tvg-name="FOX Sports 2 (USA)[Opc.1]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",FOX Sports 2 (USA)[Opc.1]
 http://190.61.101.11:7050/play/a08v/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 OpciÃ³n 1" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 3 OpciÃ³n 1
 http://177.53.153.21:8000/play/a13d/index.m3u8
@@ -389,7 +407,7 @@ http://177.53.153.21:8000/play/a13d/index.m3u8
 http://45.172.218.130:8000/play/a17a/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium HD Op. 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN Premium HD Op. 2
 http://45.188.229.33:8000/play/a1di/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium HD Op. 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium HD Op. 1
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium HD Op. 1" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium HD Op. 1
 http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 HD (Feed)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/250px-ESPN3_Logo.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",ESPN 3 HD (Feed)
 http://45.182.22.53:8000/play/a0cl/index.m3u8
@@ -405,12 +423,10 @@ http://181.224.255.210:8001/play/a0s8/index.m3u8
 http://45.188.229.33:8000/play/a1ix/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TNT Sports (Feed ARG)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports (Feed ARG)
 http://192.141.98.91:8000/play/a1ya/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports (INT)
-https://nubtv.xyz:443/nicolascerda/5SLAsC4WBmj4/486974
 #EXTINF:-1 tvg-id="" tvg-name="DSports (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (INT)
 http://45.188.229.33:8000/play/a1iw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD
-http://45.5.117.57:8200/play/a05n/index.m3u8
+http://45.5.118.152:8000/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DAZN F1" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="DAZN",DAZN F1
 http://legacy4k.pro:8000/play/VVZ5gi5T06PqSBqQpmTiZoYjZvnBb2Lv9xWVP_JnClfuIEsGAE3U_lH-I25Yhv_w/m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 1" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="DAZN",DAZN 1
@@ -435,10 +451,11 @@ https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
 https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Barça 24H" tvg-logo="https://images.pluto.tv/channels/67a52c8397782f00081879aa/colorLogoPNG_1793619685355.png" group-title="DEPORTES - FAST GRATIS",Barça 24H
 https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68cb5a116cd6d17dba0b95/colorLogoPNG_1785253726745.png" group-title="DEPORTES - FAST GRATIS",NFL Channel
+https://jmp2.uk/plu-6a68cb5a116cd6d17dba0b95.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DEPORTES ESTRELLATV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b3c06fdf730b2bc048507d096111d6c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787946349723_DETV_260x147_01_horizontal_DB_1CW_.png" group-title="DEPORTES - FAST GRATIS",DEPORTES ESTRELLATV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/rok-b3c06fdf730b2bc048507d096111d6c5.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Willow Sports" tvg-logo="https://images.pluto.tv/channels/6972546cc62833833a187f50/colorLogoPNG_1770648792020.png" group-title="DEPORTES - FAST GRATIS",Willow Sports
-https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="CINEMAX.ar" tvg-name="Cinemax" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344640/awvuauzeynupv9g4w55w.png" group-title="PELICULAS Y SERIES - LATAM",Cinemax
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/al2ac-boi6d-kl95l-3n20j.m3u8
@@ -534,6 +551,7 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
 #EXTINF:-1 tvg-id="5f5136317aedfb0007016f93" tvg-name="Cine Amor" tvg-logo="https://images.pluto.tv/channels/5f5136317aedfb0007016f93/colorLogoPNG_1757957531383.png" group-title="CINE Y SERIES - FAST LATAM",Cine Amor
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
 #EXTINF:-1 tvg-id="AVIRewind.us@SD" tvg-name="AVI Rewind" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",AVI Rewind
 http://45.70.201.81:8000/play/a010/index.m3u8
@@ -562,19 +580,30 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="NextHD.py@SD" tvg-name="Next HD" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:-1 tvg-id="5dd7ea2aeab5230009986735" tvg-name="Pluto TV Cine Romance" tvg-logo="https://images.pluto.tv/channels/5dd7ea2aeab5230009986735/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Cine Romance
+https://jmp2.uk/plu-5dd7ea2aeab5230009986735.m3u8
 #EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",MultiPremier
 https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
+#EXTINF:-1 tvg-id="655f626d57fe4a00085c7c3e" tvg-name="Pluto TV Series de Comedia" tvg-logo="https://images.pluto.tv/channels/655f626d57fe4a00085c7c3e/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Series de Comedia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8
 #EXTINF:-1 tvg-id="Novelisima.us@SD" tvg-name="Novelisima" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Novelisima
 http://138.59.177.78:9999/play/a0gg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sony Channel Andes" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Sony Channel Andes
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="5d8d164d92e97a5e107638d2" tvg-name="Cine adrenalina" tvg-logo="https://images.pluto.tv/channels/5d8d164d92e97a5e107638d2/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Cine adrenalina
-https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pluto TV Cine Accion" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Cine Accion
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
 #EXTINF:-1 tvg-id="609059dc63be6e0007b4eca6" tvg-name="Pluto TV Cine Clásico" tvg-logo="https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Cine Clásico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pluto TV Cine Clasico" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Cine Clasico
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
 #EXTINF:-1 tvg-id="Starz.us@West" tvg-name="Starz" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Starz
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 tvg-id="65662c1357fe4a00086b3eb1" tvg-name="Pluto TV Series de Aventura y Fantasía" tvg-logo="https://images.pluto.tv/channels/65662c1357fe4a00086b3eb1/colorLogoPNG_1790011926686.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Series de Aventura y Fantasía
+https://jmp2.uk/plu-65662c1357fe4a00086b3eb1.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-name="Canal Cine Dios" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cine Romantico" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Cine Romantico
@@ -590,9 +619,14 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65e9d0ad8fe4
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691536d338cb396cc8e5b40a/?X-Plex-Token=55obsA5N6WoFss7R9XLx
 #EXTINF:-1 tvg-id="6a7b455d0c6744fe86e71bd0" tvg-name="El Capo" tvg-logo="https://images.pluto.tv/channels/6a7b455d0c6744fe86e71bd0/colorLogoPNG_1788376331704.png" group-title="CINE Y SERIES - FAST LATAM",El Capo
 https://jmp2.uk/plu-6a7b455d0c6744fe86e71bd0.m3u8
+#EXTINF:-1 tvg-id="62d08af527ce19000731eaa0" tvg-name="La Familia del Barrio" tvg-logo="https://images.pluto.tv/channels/62d08af527ce19000731eaa0/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",La Familia del Barrio
+https://jmp2.uk/plu-62d08af527ce19000731eaa0.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV Series de Accion" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Series de Accion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8
+#EXTINF:-1 tvg-id="699763787cfe0ffadadd106f" tvg-name="Mi Gorda Bella" tvg-logo="https://images.pluto.tv/channels/699763787cfe0ffadadd106f/colorLogoPNG_1774993772357.png" group-title="CINE Y SERIES - FAST LATAM",Mi Gorda Bella
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-699763787cfe0ffadadd106f.m3u8
 #EXTINF:-1 tvg-id="67f95fa76b11614ab0caaef3" tvg-name="Hechiceras" tvg-logo="https://images.pluto.tv/channels/67f95fa76b11614ab0caaef3/colorLogoPNG_1747414259619.png" group-title="CINE Y SERIES - FAST LATAM",Hechiceras
 https://jmp2.uk/plu-67f95fa76b11614ab0caaef3.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Western Bound Español" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Western Bound Español
@@ -605,19 +639,24 @@ https://jmp2.uk/plu-678029c654f43dad4b5c1ec0.m3u8
 https://jmp2.uk/plu-6a7b453df5f14c2045f5f00b.m3u8
 #EXTINF:-1 tvg-id="699f405a0c8827936bd287bf" tvg-name="Cinépolis Channel" tvg-logo="https://images.pluto.tv/channels/699f405a0c8827936bd287bf/colorLogoPNG_1774560648913.png" group-title="CINE Y SERIES - FAST LATAM",Cinépolis Channel
 https://jmp2.uk/plu-699f405a0c8827936bd287bf.m3u8
-#EXTINF:-1 tvg-id="655f636d954b020008c93299" tvg-name="Pluto TV Series de Drama" tvg-logo="https://images.pluto.tv/channels/655f636d954b020008c93299/colorLogoPNG_1765466171343.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Series de Drama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://jmp2.uk/plu-655f636d954b020008c93299.m3u8
 #EXTINF:-1 tvg-id="63eb9255c111bc0008fe6ec4" tvg-name="CSI: Miami" tvg-logo="https://images.pluto.tv/channels/63eb9255c111bc0008fe6ec4/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",CSI: Miami
 https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8
+#EXTINF:-1 tvg-id="696e61287d2afdec4ff2cb75" tvg-name="Pluto TV Classic TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Classic TV Crime Drama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
+#EXTINF:-1 tvg-id="62ea3d24b8e02600071fa296" tvg-name="Pluto TV Comedy Movies" tvg-logo="https://images.pluto.tv/channels/62ea3d24b8e02600071fa296/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Comedy Movies
+https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
+#EXTINF:-1 tvg-id="62bdb0bcd707b9000739d2e5" tvg-name="Pluto TV Drama Movies" tvg-logo="https://images.pluto.tv/channels/62bdb0bcd707b9000739d2e5/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Drama Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8
 #EXTINF:-1 tvg-id="699763d184235f26d5056002" tvg-name="Enchufe.TV" tvg-logo="https://images.pluto.tv/channels/699763d184235f26d5056002/colorLogoPNG_1773231206751.png" group-title="CINE Y SERIES - FAST LATAM",Enchufe.TV
 https://jmp2.uk/plu-699763d184235f26d5056002.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Maverick Black Cinema" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Maverick Black Cinema
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5ef4e1b40d9ad000423c4430/?X-Plex-Token=55obsA5N6WoFss7R9XLx
-#EXTINF:-1 tvg-id="5cf96cc422df39f1a338d165" tvg-name="Telemundo telenovelas clásicas" tvg-logo="https://images.pluto.tv/channels/5cf96cc422df39f1a338d165/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Telemundo telenovelas clásicas
-https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8
 #EXTINF:-1 tvg-id="630f1e6073bd1800082107f0" tvg-name="Pluto TV Retro Crime Drama" tvg-logo="https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Retro Crime Drama
 https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
+#EXTINF:-1 tvg-id="62fb9ade112ca70007d8441d" tvg-name="Nonstop Drama" tvg-logo="https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Nonstop Drama
+https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Todo Cine" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Todo Cine
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-644c446d7472b186783f359e/?X-Plex-Token=55obsA5N6WoFss7R9XLx
 #EXTINF:-1 tvg-id="5ebaccf1734aaf0007142c86" tvg-name="FailArmy" tvg-logo="https://images.pluto.tv/channels/5ebaccf1734aaf0007142c86/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",FailArmy
@@ -625,22 +664,29 @@ https://jmp2.uk/plu-5ebaccf1734aaf0007142c86.m3u8
 #EXTINF:-1 tvg-id="677d93afe650a700081e5f18" tvg-name="Popeye" tvg-logo="https://images.pluto.tv/channels/677d93afe650a700081e5f18/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Popeye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-677d93afe650a700081e5f18.m3u8
+#EXTINF:-1 tvg-id="62bdacc96a3751000811842d" tvg-name="Pluto TV Westerns" tvg-logo="https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Westerns
+https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8
 #EXTINF:-1 tvg-id="699762a0172a5c3296892d92" tvg-name="Juana La Virgen" tvg-logo="https://images.pluto.tv/channels/699762a0172a5c3296892d92/colorLogoPNG_1774563132979.png" group-title="CINE Y SERIES - FAST LATAM",Juana La Virgen
 https://jmp2.uk/plu-699762a0172a5c3296892d92.m3u8
-#EXTINF:-1 tvg-id="60fb2f47c133270007327375" tvg-name="Cine aventura" tvg-logo="https://images.pluto.tv/channels/60fb2f47c133270007327375/colorLogoPNG_1757954279063.png" group-title="CINE Y SERIES - FAST LATAM",Cine aventura
-https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
+#EXTINF:-1 tvg-id="64ff270f30ab3300084e259c" tvg-name="Rookie Blue: Policías Novatos" tvg-logo="https://images.pluto.tv/channels/64ff270f30ab3300084e259c/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Rookie Blue: Policías Novatos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-64ff270f30ab3300084e259c.m3u8
 #EXTINF:-1 tvg-id="5f4d878d3d19b30007d2e782" tvg-name="70s Cinema" tvg-logo="https://images.pluto.tv/channels/5f4d878d3d19b30007d2e782/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",70s Cinema
 https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cine en español" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Cine en español
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a/?X-Plex-Token=maVxhjxP-eY_wTqiAhui
 #EXTINF:-1 tvg-id="58af4c093a41ca9d4ecabe96" tvg-name="BET Cinema" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" group-title="CINE Y SERIES - FAST LATAM",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
-#EXTINF:-1 tvg-id="678aa0b3680721c77c5035dd" tvg-name="The Walking Dead by AMC" tvg-logo="https://images.pluto.tv/channels/678aa0b3680721c77c5035dd/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",The Walking Dead by AMC
-https://jmp2.uk/plu-678aa0b3680721c77c5035dd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Epoca Dorada del Cine Mexicano" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Stingray Epoca Dorada del Cine Mexicano
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-6a739fb3c1842722eaf5eb1f.m3u8
 #EXTINF:-1 tvg-id="697c9bc2a7ce9d5a3d83504a" tvg-name="Dr. G" tvg-logo="https://images.pluto.tv/channels/697c9bc2a7ce9d5a3d83504a/colorLogoPNG_1771861519995.png" group-title="CINE Y SERIES - FAST LATAM",Dr. G
 https://jmp2.uk/plu-697c9bc2a7ce9d5a3d83504a.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FilmRise Series gratis" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",FilmRise Series gratis
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65e9d0ad8fe4ef7053c3c869/?X-Plex-Token=maVxhjxP-eY_wTqiAhui
+#EXTINF:-1 tvg-id="67f960680072d6b187a0682e" tvg-name="Números" tvg-logo="https://images.pluto.tv/channels/67f960680072d6b187a0682e/colorLogoPNG_1747415112008.png" group-title="CINE Y SERIES - FAST LATAM",Números
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8
 #EXTINF:-1 tvg-id="699769fa19ac123965833fd3" tvg-name="Cuando los Ángeles Caen" tvg-logo="https://images.pluto.tv/channels/699769fa19ac123965833fd3/colorLogoPNG_1773786938217.png" group-title="CINE Y SERIES - FAST LATAM",Cuando los Ángeles Caen
 https://jmp2.uk/plu-699769fa19ac123965833fd3.m3u8
 #EXTINF:-1 tvg-id="62d0895ebe7a970008785244" tvg-name="Daria" tvg-logo="https://images.pluto.tv/channels/62d0895ebe7a970008785244/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Daria
@@ -658,10 +704,15 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-686464b519cc
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62167144ab2095ca85353ad6/?X-Plex-Token=2FN7KaPuTN5MJEmsiY1f
 #EXTINF:-1 tvg-id="631fb6be21b7440007b9f606" tvg-name="Hechizada" tvg-logo="https://images.pluto.tv/channels/631fb6be21b7440007b9f606/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Hechizada
 https://jmp2.uk/plu-631fb6be21b7440007b9f606.m3u8
+#EXTINF:-1 tvg-id="6479ff1c17f5e10008ad2797" tvg-name="Pluto TV Series de Acción" tvg-logo="https://images.pluto.tv/channels/6479ff1c17f5e10008ad2797/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",Pluto TV Series de Acción
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CinEspanto" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",CinEspanto
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66843a1f20f405b792a3b6b5/?X-Plex-Token=55obsA5N6WoFss7R9XLx
 #EXTINF:-1 tvg-id="6aa960fa5532ad57085cf7e4" tvg-name="La Niñera" tvg-logo="https://images.pluto.tv/channels/6aa960fa5532ad57085cf7e4/colorLogoPNG_1790087436804.png" group-title="CINE Y SERIES - FAST LATAM",La Niñera
 https://jmp2.uk/plu-6aa960fa5532ad57085cf7e4.m3u8
+#EXTINF:-1 tvg-id="63211ba9cad976000794f988" tvg-name="La Selección" tvg-logo="https://images.pluto.tv/channels/63211ba9cad976000794f988/colorLogoPNG.png" group-title="CINE Y SERIES - FAST LATAM",La Selección
+https://jmp2.uk/plu-63211ba9cad976000794f988.m3u8
 #EXTINF:-1 tvg-id="69de4ad924a6d521f8b0a348" tvg-name="RCN Más" tvg-logo="https://images.pluto.tv/channels/69de4ad924a6d521f8b0a348/colorLogoPNG_1776884271790.png" group-title="CINE Y SERIES - FAST LATAM",RCN Más
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-69de4ad924a6d521f8b0a348.m3u8
@@ -671,9 +722,6 @@ https://video.ejeserver.com/live/mcitelevision.m3u8
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Grjngo - Películas Del Oeste" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Grjngo - Películas Del Oeste
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63489eff90b96ef5e0eb3282/?X-Plex-Token=A-sKYsru-hj-R4rz9agb
-#EXTINF:-1 tvg-id="6aa2faa150694e8e54750880" tvg-name="The King of Queens" tvg-logo="https://images.pluto.tv/channels/6aa2faa150694e8e54750880/colorLogoPNG_1789066693028.png" group-title="CINE Y SERIES - FAST LATAM",The King of Queens
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://jmp2.uk/plu-6aa2faa150694e8e54750880.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" tvg-name="Memorias TV Film" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Memorias TV Film
 http://190.60.41.52:25000/play/a052/index.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVSeries.co@SD" tvg-name="Memorias TV Series" tvg-logo="" group-title="CINE Y SERIES - FAST LATAM",Memorias TV Series
@@ -702,7 +750,7 @@ https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
 #EXTINF:-1 tvg-id="Canal.Pakapaka.ar" tvg-name="Paka Paka" tvg-logo="" group-title="INFANTILES - LATAM",Paka Paka
 https://ushuaia-vision.cdn.rcs.net.ar/g48EaXkDY2tZP6qmpzKjFQ/pkpk_hls/playlist.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim" tvg-logo="" group-title="INFANTILES - LATAM",Plim Plim
-http://38.250.174.39:8199/play/a03l/index.m3u8
+http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Clan TV" tvg-logo="" group-title="INFANTILES - LATAM",Clan TV
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" tvg-logo="" group-title="INFANTILES - LATAM",Cartoon Network
@@ -739,12 +787,17 @@ https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
 http://177.234.218.66:8084/play/a01x/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" tvg-logo="" group-title="INFANTILES - FAST LATAM",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-id="6254598f5083f800076d8563" tvg-name="Bob Esponja Pantalones Cuadrados" tvg-logo="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1792528902585.png" group-title="INFANTILES - FAST LATAM",Bob Esponja Pantalones Cuadrados
-https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 #EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-name="GikTVMX" tvg-logo="" group-title="INFANTILES - FAST LATAM",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon Clasico" tvg-logo="" group-title="INFANTILES - FAST LATAM",Nickelodeon Clasico
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 #EXTINF:-1 tvg-id="66c79221b1a34600087e264d" tvg-name="Hey Arnold!" tvg-logo="https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Hey Arnold!
 https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
+#EXTINF:-1 tvg-id="645952687cb4b100084ed52e" tvg-name="Nickelodeon Toons" tvg-logo="https://images.pluto.tv/channels/645952687cb4b100084ed52e/colorLogoPNG_1754038340046.png" group-title="INFANTILES - FAST LATAM",Nickelodeon Toons
+https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon en espanol" tvg-logo="" group-title="INFANTILES - FAST LATAM",Nickelodeon en espanol
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 #EXTINF:-1 tvg-id="PequesTV.pe@SD" tvg-name="Peques TV" tvg-logo="" group-title="INFANTILES - FAST LATAM",Peques TV
 https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
 #EXTINF:-1 tvg-id="5dd6dae8ce788b0009eaf77b" tvg-name="Pluto TV Kids" tvg-logo="https://images.pluto.tv/channels/5dd6dae8ce788b0009eaf77b/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Pluto TV Kids
@@ -754,10 +807,11 @@ https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
 https://cdn.kift.live/live/quantumtvla/index.m3u8
 #EXTINF:-1 tvg-id="YuGiOhenespanol.us@SD" tvg-name="Yu-Gi-Oh! en espanol" tvg-logo="" group-title="INFANTILES - FAST LATAM",Yu-Gi-Oh! en espanol
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="6322099c822bbc00074857db" tvg-name="Los Padrinos Mágicos" tvg-logo="https://images.pluto.tv/channels/6322099c822bbc00074857db/colorLogoPNG_1767810452010.png" group-title="INFANTILES - FAST LATAM",Los Padrinos Mágicos
+https://jmp2.uk/plu-6322099c822bbc00074857db.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz" tvg-logo="" group-title="INFANTILES - FAST LATAM",Chikitoonz
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="5ea7215005d66d0007e8128a" tvg-name="Rugrats" tvg-logo="https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Rugrats
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
 #EXTINF:-1 tvg-id="6482f27c17f5e10008c10ff0" tvg-name="Arthur" tvg-logo="https://images.pluto.tv/channels/6482f27c17f5e10008c10ff0/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Arthur
 https://jmp2.uk/plu-6482f27c17f5e10008c10ff0.m3u8
@@ -765,8 +819,14 @@ https://jmp2.uk/plu-6482f27c17f5e10008c10ff0.m3u8
 https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8
 #EXTINF:-1 tvg-id="DiosTeVeKids.hn@SD" tvg-name="Dios Te Ve Kids" tvg-logo="" group-title="INFANTILES - FAST LATAM",Dios Te Ve Kids
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
+#EXTINF:-1 tvg-id="5d8d08395f39465da6fb3ec4" tvg-name="Nickelodeon en español" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Nickelodeon en español
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-name="El Chavo TV" tvg-logo="" group-title="INFANTILES - FAST LATAM",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 tvg-id="62bdb75c3afd1200079146a6" tvg-name="Nick Jr. Pluto TV" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Nick Jr. Pluto TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
 #EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-name="EnerGeek" tvg-logo="" group-title="INFANTILES - FAST LATAM",EnerGeek
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="EnerGeekFAN.cl@SD" tvg-name="EnerGeek FAN" tvg-logo="" group-title="INFANTILES - FAST LATAM",EnerGeek FAN
@@ -775,14 +835,14 @@ https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="6452c77ed3fdde00080eb3a8" tvg-name="90s Kids TV 2" tvg-logo="https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",90s Kids TV 2
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
-#EXTINF:-1 tvg-id="63f87d057533d80008ab9549" tvg-name="SpongeBob SquarePants" tvg-logo="https://images.pluto.tv/channels/63f87d057533d80008ab9549/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",SpongeBob SquarePants
-https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
 #EXTINF:-1 tvg-id="656e28a2954b020008ed133a" tvg-name="Dora La Exploradora" tvg-logo="https://images.pluto.tv/channels/656e28a2954b020008ed133a/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Dora La Exploradora
 https://jmp2.uk/plu-656e28a2954b020008ed133a.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVToons.co@SD" tvg-name="Memorias TV Toons" tvg-logo="" group-title="INFANTILES - FAST LATAM",Memorias TV Toons
 http://190.60.41.52:25000/play/a054/index.m3u8
 #EXTINF:-1 tvg-id="6408b41b83f58900081d91ad" tvg-name="Pluto TV Retro Kid" tvg-logo="https://images.pluto.tv/channels/6408b41b83f58900081d91ad/colorLogoPNG.png" group-title="INFANTILES - FAST LATAM",Pluto TV Retro Kid
 https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8
+#EXTINF:-1 tvg-id="6452c814939a590008567a3b" tvg-name="90's Kids" tvg-logo="https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png" group-title="INFANTILES - FAST LATAM",90's Kids
+https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" tvg-name="Starz Kids & Family" tvg-logo="" group-title="INFANTILES - FAST LATAM",Starz Kids & Family
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-name="TL+" tvg-logo="" group-title="INFANTILES - FAST LATAM",TL+
